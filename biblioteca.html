@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es" class="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Biblioteca de Legislación — LexIAParaguay</title>
+    <meta
+      name="description"
+      content="Biblioteca de legislación vigente del Paraguay verificada contra la BACN y el Poder Judicial."
+    />
+    <meta name="theme-color" content="#0F1F33" />
+    <link rel="icon" type="image/png" href="assets/img/app_logo.png" />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/pages.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body data-requires-auth="true" data-page="biblioteca">
+    <div data-header></div>
+
+    <main class="page">
+      <section class="hero" style="margin-bottom: 18px">
+        <span class="eyebrow pill pill-oro">Biblioteca</span>
+        <h1 style="margin-top: 10px">Legislación vigente</h1>
+        <p style="margin-top: 8px">
+          <span data-count>—</span> normas de consulta obligada, con ley, año y acceso directo al texto
+          publicado por la BACN y el Poder Judicial.
+        </p>
+      </section>
+
+      <div class="card card-pad stack">
+        <div class="dic-search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" /></svg>
+          <input class="input" type="search" placeholder="Buscar por título, número o categoría…" data-search aria-label="Buscar norma" />
+        </div>
+        <div class="chip-row" data-chips></div>
+      </div>
+
+      <div class="grid g3" data-grid style="margin-top: 14px"></div>
+      <div class="empty hidden" data-empty style="margin-top: 14px">
+        <span>No encontramos normas con ese criterio.</span>
+      </div>
+    </main>
+
+    <div data-footer></div>
+    <script type="module" src="assets/js/app.js"></script>
+    <script type="module" src="assets/js/biblioteca.js"></script>
+  </body>
+</html>

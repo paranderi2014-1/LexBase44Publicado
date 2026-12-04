@@ -1,0 +1,32 @@
+[
+  {
+    "question": "¿Puedo exportar mis expedientes?",
+    "answer": "Sí. Cada análisis de expediente se puede descargar en formato de texto para incorporarlo a tu sistema de gestión, y los escritos generados se exportan listos para presentar ante el juzgado.",
+    "category": "Expedientes"
+  },
+  {
+    "question": "¿Mis datos están protegidos?",
+    "answer": "Sí. Las consultas se almacenan cifradas y solo las ve el equipo legal asignado. Rige el secreto profesional del abogado conforme a la Ley 1333/98 y la Ley 1969/02 de protección de datos personales.",
+    "category": "Seguridad"
+  },
+  {
+    "question": "¿Cómo funciona el cálculo de plazos?",
+    "answer": "La calculadora aplica el art. 148 del Código Procesal Civil: excluye sábados, domingos y feriados oficiales de la CSJ, y fija el vencimiento a las 18:00 hs de Paraguay. Si el plazo cae en día inhábil, se corre al siguiente día hábil.",
+    "category": "Plazos"
+  },
+  {
+    "question": "¿Qué incluye LexIAParaguay PRO?",
+    "answer": "Chat Ley Py con citas de artículos, modo investigación con jurisprudencia de la CSJ, análisis de expedientes en PDF, redactor judicial, calculadora de plazos con feriados oficiales y biblioteca de modelos.",
+    "category": "Planes"
+  },
+  {
+    "question": "¿Atienden urgencias penales y niñez?",
+    "answer": "Sí. Contamos con guardia de urgencias 24/7 para el Fuero Penal y el Fuero de Niñez y Adolescencia. Para estos casos conviene escribir por WhatsApp indicando «urgente» en el primer mensaje.",
+    "category": "Urgencias"
+  },
+  {
+    "question": "¿Cómo agendar una consulta jurídica?",
+    "answer": "Usá el formulario de Contacto Tiempo Real de esta página o escribinos por WhatsApp al +595 983 649 896. Toda consulta queda sellada con la hora oficial de Paraguay y respondemos en un plazo aproximado de 15 minutos en horario de oficina.",
+    "category": "Consultas"
+  }
+]

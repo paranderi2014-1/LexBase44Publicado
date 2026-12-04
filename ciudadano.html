@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es" class="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Espacio Ciudadano — LexIAParaguay</title>
+    <meta
+      name="description"
+      content="Herramientas autoguiadas para resolver lo simple y derivación a un abogado verificado cuando el caso lo requiere."
+    />
+    <meta name="theme-color" content="#0F1F33" />
+    <link rel="icon" type="image/png" href="assets/img/app_logo.png" />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/pages.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body data-requires-auth="true" data-page="ciudadano">
+    <div data-header></div>
+
+    <main class="page">
+      <section class="hero" style="margin-bottom: 18px">
+        <span class="eyebrow pill pill-celeste">Espacio ciudadano</span>
+        <h1 style="margin-top: 10px">Describí tu problema, te orientamos</h1>
+        <p style="margin-top: 8px">
+          Herramientas autoguiadas para resolver lo simple y derivación a un abogado verificado cuando
+          el caso lo requiere.
+        </p>
+        <div class="row wrap" style="margin-top: 16px">
+          <a class="btn btn-primary" href="ciudadano-consulta.html">Empezar mi consulta guiada</a>
+          <a class="btn btn-outline" href="ciudadano-ayuda.html">Centro de ayuda legal</a>
+          <span class="pill pill-exito">Datos protegidos</span>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="row-between">
+          <div>
+            <p class="eyebrow">Módulos prioritarios</p>
+            <h2 style="font-size: 1.15rem; margin-top: 4px">¿Qué necesitás hoy?</h2>
+          </div>
+        </div>
+        <div class="ciud-grid" data-modulos></div>
+      </section>
+
+      <section class="section">
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <p class="card-title">Cómo funciona</p>
+              <p class="tiny muted">Cuatro pasos, sin lenguaje técnico</p>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="grid g4">
+              <div class="ciud-step"><span class="n">1</span><div><h3>Contás tu caso</h3><p>Respondés preguntas breves, cargás documentos y recibís un resumen comprensible.</p></div></div>
+              <div class="ciud-step"><span class="n">2</span><div><h3>Se ordena el caso</h3><p>La app identifica el área, la urgencia y los documentos faltantes.</p></div></div>
+              <div class="ciud-step"><span class="n">3</span><div><h3>Elegís el camino</h3><p>Orientación gratuita, documento autogenerado o consulta con abogado.</p></div></div>
+              <div class="ciud-step"><span class="n">4</span><div><h3>Recibís el resultado</h3><p>Resumen, documentos finales y recomendaciones de resguardo.</p></div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section grid g2">
+        <article class="card card-pad stack">
+          <span class="eyebrow">Límites y seguridad</span>
+          <ul class="check-list">
+            <li>Información legal general: contenidos educativos sobre derechos y procedimientos.</li>
+            <li>Herramienta de apoyo: cuestionarios, cálculos y modelos que ordenan su caso.</li>
+            <li>Asesoramiento jurídico profesional: solo lo brinda un abogado matriculado que toma el caso.</li>
+            <li>No se prometen resultados judiciales, plazos ciertos ni éxito de trámites.</li>
+            <li>Los contenidos sensibles (violencia, niñez, penal, salud mental y emergencias) requieren revisión humana antes de usarse.</li>
+          </ul>
+        </article>
+
+        <article class="card card-pad stack">
+          <span class="eyebrow">Derivación profesional</span>
+          <p class="small muted">
+            La derivación se habilita con identidad, matrícula profesional y especialidad verificadas.
+          </p>
+          <dl>
+            <div class="kv"><dt>Profesional</dt><dd>Abg. Cristhian Paranderi</dd></div>
+            <div class="kv"><dt>WhatsApp</dt><dd><a href="https://wa.me/595983649896" target="_blank" rel="noopener">+595 983 649 896</a></dd></div>
+            <div class="kv"><dt>Horario</dt><dd>Lunes a viernes de 07:00 a 20:00</dd></div>
+            <div class="kv"><dt>Ubicación</dt><dd>Asunción, Paraguay</dd></div>
+          </dl>
+          <div class="row wrap">
+            <a class="btn btn-wa" href="https://wa.me/595983649896" target="_blank" rel="noopener">WhatsApp</a>
+            <a class="btn btn-outline" href="contacto.html">Ver contacto</a>
+            <a class="btn btn-outline" href="calculadora.html">Calcular un plazo</a>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <div data-footer></div>
+    <script type="module" src="assets/js/app.js"></script>
+    <script type="module" src="assets/js/ciudadano.js"></script>
+  </body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "name": "LexIAParaguay — Asistente Jurídico Paraguayo",
+  "short_name": "LexIAPy",
+  "description": "Chat legal, calculadora de plazos art. 148 CPC, visor de expedientes, redactor judicial, biblioteca y diccionario jurídico paraguayo.",
+  "lang": "es-PY",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0f17",
+  "theme_color": "#0F1F33",
+  "icons": [
+    {
+      "src": "assets/img/app_logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/img/app_logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

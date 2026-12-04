@@ -1,0 +1,21 @@
+{
+  "anio": 2026,
+  "horaLimite": "18:00",
+  "dias": [
+    { "fecha": "2026-01-01", "nombre": "Año Nuevo", "tipo": "feriado" },
+    { "fecha": "2026-03-02", "nombre": "Día de los Héroes", "tipo": "feriado" },
+    { "fecha": "2026-04-02", "nombre": "Jueves Santo", "tipo": "feriado" },
+    { "fecha": "2026-04-03", "nombre": "Viernes Santo", "tipo": "feriado" },
+    { "fecha": "2026-05-01", "nombre": "Día del Trabajador", "tipo": "feriado" },
+    { "fecha": "2026-05-14", "nombre": "Independencia Nacional", "tipo": "feriado" },
+    { "fecha": "2026-05-15", "nombre": "Independencia Nacional", "tipo": "feriado" },
+    { "fecha": "2026-06-12", "nombre": "Paz del Chaco", "tipo": "feriado" },
+    { "fecha": "2026-08-15", "nombre": "Fundación de Asunción", "tipo": "feriado" },
+    { "fecha": "2026-09-29", "nombre": "Batalla de Boquerón", "tipo": "feriado" },
+    { "fecha": "2026-12-08", "nombre": "Virgen de Caacupé", "tipo": "feriado" },
+    { "fecha": "2026-12-25", "nombre": "Navidad", "tipo": "feriado" },
+    { "fecha": "2026-12-24", "nombre": "Asueto judicial — Nochebuena", "tipo": "asueto" },
+    { "fecha": "2026-12-31", "nombre": "Asueto judicial — Fin de año", "tipo": "asueto" }
+  ],
+  "nota": "Feriados nacionales con adhesión del Poder Judicial y asuetos de la Corte Suprema de Justicia. Los plazos se computan en días hábiles y vencen a las 18:00 hs del último día (art. 148 CPC)."
+}

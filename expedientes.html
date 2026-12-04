@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es" class="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Visor de Expedientes — LexIAParaguay</title>
+    <meta name="description" content="Cartera de expedientes: análisis, movimientos y próximos vencimientos." />
+    <meta name="theme-color" content="#0F1F33" />
+    <link rel="icon" type="image/png" href="assets/img/app_logo.png" />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/pages.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body data-requires-auth="true" data-page="expedientes">
+    <div data-header></div>
+
+    <main class="page">
+      <section class="hero" style="margin-bottom: 18px">
+        <div class="row-between wrap">
+          <div>
+            <span class="eyebrow pill pill-oro">Visor de expedientes</span>
+            <h1 style="margin-top: 10px">Tu cartera de expedientes</h1>
+            <p style="margin-top: 8px">
+              Cada expediente es privado por defecto. Registrá movimientos y seguí los vencimientos.
+            </p>
+          </div>
+          <button class="btn btn-primary" type="button" data-nuevo>Nuevo expediente</button>
+        </div>
+      </section>
+
+      <section class="card card-pad stack hidden" data-form-card>
+        <div class="row-between">
+          <p class="card-title">Nuevo expediente</p>
+          <button class="icon-btn" type="button" data-cerrar aria-label="Cerrar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg>
+          </button>
+        </div>
+        <form class="grid g2" data-exp-form>
+          <div class="field">
+            <label for="caratula">Carátula</label>
+            <input class="input" id="caratula" name="caratula" placeholder="Banco X c/ Juan Pérez s/ cobro de guaraníes" required />
+          </div>
+          <div class="field">
+            <label for="numero">Número de expediente</label>
+            <input class="input" id="numero" name="numero" placeholder="1234/2026" />
+          </div>
+          <div class="field">
+            <label for="juzgado">Juzgado</label>
+            <input class="input" id="juzgado" name="juzgado" placeholder="Juzgado Civil y Comercial N° 3" />
+          </div>
+          <div class="field">
+            <label for="fuero">Fuero</label>
+            <select class="select" id="fuero" name="fuero">
+              <option>Civil y Comercial</option>
+              <option>Laboral</option>
+              <option>Penal</option>
+              <option>Familia</option>
+              <option>Niñez y Adolescencia</option>
+              <option>Administrativo</option>
+              <option>Constitucional</option>
+              <option>Tributario</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="cliente">Cliente / parte</label>
+            <input class="input" id="cliente" name="cliente" placeholder="Nombre del cliente" />
+          </div>
+          <div class="field">
+            <label for="vencimiento">Próximo vencimiento</label>
+            <input class="input" id="vencimiento" name="vencimiento" type="date" />
+          </div>
+          <div class="field" style="grid-column: 1 / -1">
+            <label for="notas">Notas del análisis</label>
+            <textarea class="textarea" id="notas" name="notas" placeholder="Hechos relevantes, pretensión, prueba ofrecida…"></textarea>
+          </div>
+          <div class="row wrap" style="grid-column: 1 / -1">
+            <button class="btn btn-primary" type="submit">Guardar expediente</button>
+            <button class="btn btn-outline" type="button" data-cancelar>Cancelar</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="section" data-list-section>
+        <div class="exp-grid" data-list></div>
+        <div class="empty hidden" data-empty>
+          <span>Todavía no cargaste expedientes. Usá «Nuevo expediente» para empezar.</span>
+        </div>
+      </section>
+
+      <section class="section hidden" data-detail>
+        <div class="row-between wrap">
+          <button class="btn btn-ghost btn-sm" type="button" data-volver>← Volver al listado</button>
+          <button class="btn btn-outline btn-sm" type="button" data-eliminar>Eliminar expediente</button>
+        </div>
+        <article class="card card-pad stack" data-detail-body></article>
+      </section>
+    </main>
+
+    <div data-footer></div>
+    <script type="module" src="assets/js/app.js"></script>
+    <script type="module" src="assets/js/expedientes.js"></script>
+  </body>
+</html>

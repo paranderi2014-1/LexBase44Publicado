@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es" class="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Consulta guiada — LexIAParaguay</title>
+    <meta name="description" content="Consulta guiada por área legal con preguntas simples y derivación al abogado cuando corresponde." />
+    <meta name="theme-color" content="#0F1F33" />
+    <link rel="icon" type="image/png" href="assets/img/app_logo.png" />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/pages.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body data-requires-auth="true" data-page="ciudadano-consulta">
+    <div data-header></div>
+
+    <main class="page page-narrow">
+      <a class="btn btn-ghost btn-sm" href="ciudadano.html" style="margin-bottom: 10px">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19-7-7 7-7" /><path d="M19 12H5" /></svg>
+        Espacio ciudadano
+      </a>
+
+      <section class="hero" style="margin-bottom: 18px">
+        <span class="eyebrow pill pill-celeste">Consulta guiada</span>
+        <h1 style="margin-top: 10px">Contanos qué te pasó</h1>
+        <p style="margin-top: 8px">
+          Preguntas simples, en lenguaje claro. Al final recibís un resumen y el camino recomendado.
+        </p>
+      </section>
+
+      <form class="card card-pad stack" data-consulta-form>
+        <div class="field">
+          <label>1. ¿Cuál es el área de tu problema?</label>
+          <div class="chip-row" data-areas>
+            <button class="chip" type="button" data-value="Laboral" aria-pressed="false">Laboral</button>
+            <button class="chip" type="button" data-value="Familia" aria-pressed="false">Familia</button>
+            <button class="chip" type="button" data-value="Consumo" aria-pressed="false">Consumo</button>
+            <button class="chip" type="button" data-value="Arrendamientos" aria-pressed="false">Arrendamientos</button>
+            <button class="chip" type="button" data-value="Niñez y adolescencia" aria-pressed="false">Niñez</button>
+            <button class="chip" type="button" data-value="Violencia" aria-pressed="false">Violencia</button>
+            <button class="chip" type="button" data-value="Trámites" aria-pressed="false">Trámites</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>2. ¿Qué situación se parece más a la tuya?</label>
+          <div class="chip-row" data-situaciones>
+            <button class="chip" type="button" data-value="Me despidieron" aria-pressed="false">Me despidieron</button>
+            <button class="chip" type="button" data-value="Tengo un contrato" aria-pressed="false">Tengo un contrato</button>
+            <button class="chip" type="button" data-value="Me deben dinero" aria-pressed="false">Me deben dinero</button>
+            <button class="chip" type="button" data-value="Necesito un poder" aria-pressed="false">Necesito un poder</button>
+            <button class="chip" type="button" data-value="Quiero denunciar algo" aria-pressed="false">Quiero denunciar algo</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="relato">3. Contá brevemente lo que pasó</label>
+          <textarea class="textarea" id="relato" name="relato" placeholder="Fechas, nombres de las partes y qué necesitás resolver. No incluyas datos sensibles sin anonimizar." required></textarea>
+        </div>
+
+        <label class="row" style="align-items:flex-start;gap:10px;font-size:12.5px">
+          <input type="checkbox" name="urgente" style="margin-top:3px;width:16px;height:16px" />
+          <span>Es urgente: hay un plazo corriendo o un riesgo actual.</span>
+        </label>
+
+        <button class="btn btn-primary btn-lg" type="submit">Ver orientación</button>
+        <p class="tiny muted">
+          La consulta se guarda solo en este navegador. No se envía a ningún servidor en esta
+          reconstrucción.
+        </p>
+      </form>
+
+      <section class="card card-pad stack hidden" data-result style="margin-top: 16px">
+        <div class="row-between">
+          <span class="eyebrow">Resumen de tu consulta</span>
+          <span class="pill" data-result-area>—</span>
+        </div>
+        <div data-result-body></div>
+      </section>
+    </main>
+
+    <div data-footer></div>
+    <script type="module" src="assets/js/app.js"></script>
+    <script type="module" src="assets/js/ciudadano-consulta.js"></script>
+  </body>
+</html>

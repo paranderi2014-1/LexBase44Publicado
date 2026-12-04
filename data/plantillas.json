@@ -1,0 +1,82 @@
+[
+  {
+    "id": "demanda-civil",
+    "titulo": "Demanda ordinaria civil",
+    "categoria": "Civil y Comercial",
+    "base": "Arts. 215, 223 CPC",
+    "descripcion": "Escrito inicial con individualización de partes, hechos, derecho y petitorio para juicios ordinarios civiles.",
+    "cuerpo": "SEÑOR JUEZ DE PRIMERA INSTANCIA EN LO CIVIL Y COMERCIAL\n\n{{actor}}, con domicilio real en {{domicilio_actor}} y constituido en {{domicilio_constituido}}, por derecho propio / por la representación que acredito, respetuosamente digo:\n\nI. OBJETO\nQue vengo a promover DEMANDA ORDINARIA contra {{demandado}}, con domicilio en {{domicilio_demandado}}, por {{objeto}}, conforme a los arts. 215 y 223 del Código Procesal Civil.\n\nII. HECHOS\n{{hechos}}\n\nIII. DERECHO\nFundo la pretensión en {{fundamento_legal}} y en la doctrina y jurisprudencia aplicables.\n\nIV. COMPETENCIA Y PROCEDIMIENTO\nVuestra Excelencia resulta competente por el territorio y la materia; el procedimiento aplicable es el juicio ordinario (art. 215 CPC).\n\nV. PRUEBA\nOfrezco: a) documental que se acompaña; b) confesoria; c) testimonial; d) pericial; e) informativa.\n\nVI. PETITORIO\nPor lo expuesto, solicito: 1) tener por presentada la demanda y por constituido el domicilio; 2) dar traslado a la contraria; 3) en definitiva, hacer lugar a la demanda con costas.\n\nProveer de conformidad.\n\nSERÁ JUSTICIA."
+  },
+  {
+    "id": "contestacion-civil",
+    "titulo": "Contestación de demanda civil",
+    "categoria": "Civil y Comercial",
+    "base": "Arts. 223, 226 CPC",
+    "descripcion": "Respuesta a la demanda con negaciones, excepciones previas y ofrecimiento de prueba.",
+    "cuerpo": "SEÑOR JUEZ {{juzgado}}\n\n{{demandado}}, por mi propio derecho / en mi carácter de {{caracter}}, en autos caratulados «{{caratula}}», a Vuestra Excelencia digo:\n\nI. OBJETO\nQue vengo a CONTESTAR la demanda promovida en mi contra, solicitando su rechazo con costas.\n\nII. NEGACIONES\nNiego categóricamente todos y cada uno de los hechos expuestos en la demanda que no sean expresamente reconocidos en este escrito, en especial {{negaciones}}.\n\nIII. EXCEPCIONES\n{{excepciones}}\n\nIV. HECHOS QUE SE RECONOCEN\n{{hechos_reconocidos}}\n\nV. PRUEBA\nOfrezco la prueba que hace a mi derecho: documental, confesoria, testimonial, pericial e informativa.\n\nVI. PETITORIO\nSolicito tener por contestada la demanda en tiempo y forma, por opuestas las excepciones, y en definitiva rechazar la pretensión con costas.\n\nSERÁ JUSTICIA."
+  },
+  {
+    "id": "demanda-laboral",
+    "titulo": "Demanda laboral por despido injustificado",
+    "categoria": "Laboral",
+    "base": "Arts. 87, 91, 218, 243 CT",
+    "descripcion": "Reclamo de indemnización, preaviso, vacaciones y aguinaldo con liquidación detallada.",
+    "cuerpo": "SEÑOR JUEZ DE PRIMERA INSTANCIA DEL TRABAJO\n\n{{trabajador}}, con domicilio en {{domicilio}}, por derecho propio, digo:\n\nI. OBJETO\nQue promuevo DEMANDA LABORAL contra {{empleador}}, con domicilio en {{domicilio_empleador}}, por DESPIDO INJUSTIFICADO y cobro de rubros laborales, conforme a los arts. 87, 91, 218 y 243 del Código del Trabajo.\n\nII. RELACIÓN LABORAL\nPresté servicios desde {{fecha_ingreso}} hasta {{fecha_egreso}}, cumpliendo la jornada de {{jornada}}, con una remuneración mensual de Gs. {{salario}}, bajo las órdenes y dependencia de la demandada.\n\nIII. HECHOS\n{{hechos}}\n\nIV. LIQUIDACIÓN\nPreaviso, indemnización por antigüedad, vacaciones proporcionales, aguinaldo proporcional, salarios adeudados e indemnización del art. 88 CT: total Gs. {{total}}.\n\nV. PRUEBA\nOfrezco: planillas de IPS, testigos, documental, pericial contable e informativa al MTESS.\n\nVI. PETITORIO\nSolicito hacer lugar a la demanda, con intereses y costas.\n\nSERÁ JUSTICIA."
+  },
+  {
+    "id": "alimentos",
+    "titulo": "Demanda de alimentos y fijación provisoria",
+    "categoria": "Familia",
+    "base": "Ley 1680/01, Arts. 94 y ss.",
+    "descripcion": "Prestación alimentaria con pedido de cuota provisoria y medidas de garantía.",
+    "cuerpo": "SEÑOR JUEZ DE PRIMERA INSTANCIA EN LO CIVIL — FUERO DE LA NIÑEZ\n\n{{actor}}, en representación de {{menor}}, con domicilio en {{domicilio}}, digo:\n\nI. OBJETO\nQue promuevo DEMANDA DE ALIMENTOS contra {{demandado}}, progenitor del niño/a, solicitando la fijación de una cuota mensual y su fijación provisoria (art. 94 y ss. Ley 1680/01).\n\nII. HECHOS\n{{hechos}}\n\nIII. NECESIDADES Y CAPACIDAD\nEl niño/a requiere Gs. {{necesidad}} mensuales para vivienda, alimentación, salud y educación. El demandado percibe ingresos de {{ingresos}} y no cumple con su obligación.\n\nIV. CUOTA PROVISORIA\nSolicito se fije provisoriamente la suma de Gs. {{cuota}} mensual, con descuento directo sobre haberes si correspondiere.\n\nV. PRUEBA\nPartida de nacimiento, constancias de gastos, informes de ingresos, testimonial e informativa.\n\nVI. PETITORIO\nSolicito: 1) cuota provisoria; 2) citación y traslado; 3) sentencia favorable con costas.\n\nSERÁ JUSTICIA."
+  },
+  {
+    "id": "amparo",
+    "titulo": "Acción de amparo constitucional",
+    "categoria": "Constitucional",
+    "base": "Art. 134 CN; Ley 1337/88",
+    "descripcion": "Vía urgente contra actos u omisiones ilegítimas que lesionan derechos fundamentales.",
+    "cuerpo": "SEÑOR JUEZ DE PRIMERA INSTANCIA EN LO CIVIL Y COMERCIAL\n\n{{actor}}, con domicilio en {{domicilio}}, digo:\n\nI. OBJETO\nQue promuevo ACCIÓN DE AMPARO CONSTITUCIONAL contra {{demandado}}, por el acto/omisión consistente en {{acto}}, que lesiona mis derechos de {{derechos}}, conforme al art. 134 de la Constitución Nacional y la Ley 1337/88.\n\nII. HECHOS\n{{hechos}}\n\nIII. ILEGITIMIDAD MANIFIESTA\nEl acto carece de fundamento legal y afecta derechos reconocidos expresamente por la Constitución, sin que exista otro medio idóneo para la tutela urgente.\n\nIV. PRUEBA\nDocumental que se acompaña e informativa.\n\nV. PETITORIO\nSolicito: 1) la urgente tramitación; 2) se ordene a la autoridad el cese del acto y el restablecimiento del derecho; 3) costas.\n\nSERÁ JUSTICIA."
+  },
+  {
+    "id": "apelacion",
+    "titulo": "Recurso de apelación",
+    "categoria": "Civil y Comercial",
+    "base": "Arts. 400 y ss. CPC",
+    "descripcion": "Impugnación fundada de resoluciones con expresión concreta de los agravios.",
+    "cuerpo": "SEÑOR JUEZ {{juzgado}}\n\n{{recurrente}}, en autos «{{caratula}}», digo:\n\nI. OBJETO\nQue interpongo RECURSO DE APELACIÓN contra la {{resolucion}}, notificada el {{fecha}}, conforme a los arts. 400 y siguientes del Código Procesal Civil.\n\nII. AGRAVIOS\nPrimer agravio: {{agravio_1}}\nSegundo agravio: {{agravio_2}}\n\nIII. DERECHO\nLa resolución recurrida vulnera {{normas}}, como se demuestra en el desarrollo precedente.\n\nIV. PETITORIO\nSolicito: 1) tener por interpuesto el recurso en tiempo y forma; 2) elevar los autos al superior; 3) revocar la resolución apelada.\n\nSERÁ JUSTICIA."
+  },
+  {
+    "id": "denuncia-penal",
+    "titulo": "Denuncia penal",
+    "categoria": "Penal",
+    "base": "Arts. 245, 246 CPP",
+    "descripcion": "Relato circunstanciado del hecho punible con ofrecimiento de elementos de convicción.",
+    "cuerpo": "AGENTE FISCAL DEL MINISTERIO PÚBLICO\n\n{{denunciante}}, con domicilio en {{domicilio}}, teléfono {{telefono}}, digo:\n\nI. OBJETO\nQue formulo DENUNCIA penal contra {{denunciado}}, por el hecho punible de {{figura_penal}}, conforme a los arts. 245 y 246 del Código Procesal Penal.\n\nII. RELATO DE LOS HECHOS\nFecha: {{fecha}}. Lugar: {{lugar}}.\nCircunstancias: {{relato}}\n\nIII. ELEMENTOS DE CONVICCIÓN\nSe acompañan {{elementos}} y se ofrece la testimonial de {{testigos}}.\n\nIV. PETITORIO\nSolicito: 1) tener por formulada la denuncia; 2) disponer la investigación; 3) adoptar las medidas de protección que correspondan.\n\nSERÁ JUSTICIA."
+  },
+  {
+    "id": "pruebas",
+    "titulo": "Escrito de ofrecimiento de pruebas",
+    "categoria": "Civil y Comercial",
+    "base": "Arts. 293 y ss. CPC",
+    "descripcion": "Ofrecimiento de documental, testimonial, pericial e informativa con objeto de cada medio.",
+    "cuerpo": "SEÑOR JUEZ {{juzgado}}\n\n{{parte}}, en autos «{{caratula}}», digo:\n\nI. OBJETO\nQue en tiempo y forma vengo a OFRECER PRUEBA conforme a los arts. 293 y siguientes del Código Procesal Civil.\n\nII. DOCUMENTAL\nSe acompaña: {{documental}}.\n\nIII. CONFESORIA\nSolicito la absolución de posiciones de {{parte_contraria}} sobre los puntos {{puntos}}.\n\nIV. TESTIMONIAL\nOfrezco la declaración de {{testigos}}, quienes serán examinados sobre {{objeto_testimonial}}.\n\nV. PERICIAL\nSolicito pericia {{tipo_pericia}} con el objeto de {{objeto_pericia}}.\n\nVI. INFORMATIVA\nSe libre oficio a {{organismo}} a fin de que informe sobre {{informe}}.\n\nSERÁ JUSTICIA."
+  },
+  {
+    "id": "usucapion",
+    "titulo": "Demanda de usucapión",
+    "categoria": "Civil y Comercial",
+    "base": "Arts. 1979 y ss. CC",
+    "descripcion": "Prescripción adquisitiva con descripción del inmueble y acreditación de la posesión.",
+    "cuerpo": "SEÑOR JUEZ DE PRIMERA INSTANCIA EN LO CIVIL Y COMERCIAL\n\n{{actor}}, con domicilio en {{domicilio}}, digo:\n\nI. OBJETO\nQue promuevo DEMANDA DE USUCAPIÓN (prescripción adquisitiva) del inmueble individualizado como {{inmueble}}, Finca N° {{finca}}, Padrón N° {{padron}}, conforme a los arts. 1979 y siguientes del Código Civil.\n\nII. POSESIÓN\nPoseo el inmueble en forma pública, pacífica, continua e ininterrumpida desde {{fecha_inicio}}, con ánimo de dueño, realizando actos posesorios consistentes en {{actos}}.\n\nIII. PRUEBA\nTítulo/antecedentes, planos, impuestos y servicios pagados, testimonial e informe al Catastro.\n\nIV. PETITORIO\nSolicito: 1) tener por presentada la demanda; 2) citar a los colindantes y al Ministerio Público; 3) declarar adquirido el dominio por prescripción y ordenar la inscripción registral.\n\nSERÁ JUSTICIA."
+  },
+  {
+    "id": "mero-tramite",
+    "titulo": "Escrito de mero trámite",
+    "categoria": "Civil y Comercial",
+    "base": "Arts. 87, 91 CPC",
+    "descripcion": "Presentación simple para impulsar el procedimiento o dejar constancia de un domicilio.",
+    "cuerpo": "SEÑOR JUEZ {{juzgado}}\n\n{{parte}}, en autos «{{caratula}}», digo:\n\nI. OBJETO\nQue vengo a {{objeto}}, solicitando se provea conforme a derecho.\n\nII. FUNDAMENTO\n{{fundamento}}\n\nIII. PETITORIO\nSolicito: 1) tener por presentado el escrito; 2) {{peticion}}; 3) proveer de conformidad.\n\nSERÁ JUSTICIA."
+  }
+]

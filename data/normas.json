@@ -1,0 +1,292 @@
+[
+  {
+    "titulo": "Constitución Nacional de 1992",
+    "numero": "CN 1992",
+    "anio": 1992.0,
+    "categoria": "Base transversal",
+    "url_oficial": "https://www.bacn.gov.py/leyes-paraguayas/9580/constitucion-de-la-republica-del-paraguay",
+    "fuente": "BACN",
+    "verificado": true,
+    "orden": 0.0
+  },
+  {
+    "titulo": "Código de Organización Judicial",
+    "numero": "879/81",
+    "anio": 1981.0,
+    "categoria": "Base transversal",
+    "url_oficial": "https://www.bacn.gov.py/leyes-paraguayas/2321/ley-n-879-codigo-de-organizacion-judicial",
+    "fuente": "BACN",
+    "verificado": true,
+    "orden": 1.0
+  },
+  {
+    "titulo": "Código Civil Paraguayo",
+    "numero": "1183/85",
+    "anio": 1985.0,
+    "categoria": "Base transversal",
+    "url_oficial": "https://www.bacn.gov.py/leyes-paraguayas/5293/ley-n-1183-codigo-civil",
+    "fuente": "BACN",
+    "verificado": true,
+    "orden": 2.0
+  },
+  {
+    "titulo": "Ley de Tasas Judiciales",
+    "numero": "669/95",
+    "anio": 1995.0,
+    "categoria": "Base transversal",
+    "url_oficial": "https://www.bacn.gov.py/leyes-paraguayas/2342/ley-n-669-modifica-los-gravamenes-especificos-establecidos-en-la-ley-n-28471-de-tasas-judiciales",
+    "fuente": "BACN",
+    "verificado": true,
+    "orden": 3.0
+  },
+  {
+    "titulo": "Servicios de Confianza / Firma Digital",
+    "numero": "6822/21",
+    "anio": 2021.0,
+    "categoria": "Base transversal",
+    "url_oficial": "https://www.bacn.gov.py/leyes-paraguayas/10318/ley-n-6822-de-los-servicios-de-confianza-para-las-transacciones-electronicas-del-documento-electronico-y-los-documentos-transmisibles-electronicos",
+    "fuente": "BACN",
+    "verificado": true,
+    "orden": 4.0
+  },
+  {
+    "titulo": "Código Procesal Civil",
+    "numero": "1337/88",
+    "anio": 1988.0,
+    "categoria": "Civil, Comercial y Contencioso Administrativo",
+    "url_oficial": "https://www.bacn.gov.py/leyes-paraguayas/3038/ley-n-1337-codigo-procesal-civil",
+    "fuente": "BACN",
+    "verificado": true,
+    "orden": 5.0
+  },
+  {
+    "titulo": "Código del Comerciante",
+    "numero": "1034/83",
+    "anio": 1983.0,
+    "categoria": "Civil, Comercial y Contencioso Administrativo",
+    "url_oficial": "https://www.bacn.gov.py/leyes-paraguayas/2538/ley-n-1034-del-comerciante",
+    "fuente": "BACN",
+    "verificado": true,
+    "orden": 6.0
+  },
+  {
+    "titulo": "Ley de Quiebras",
+    "numero": "154/69",
+    "anio": 1969.0,
+    "categoria": "Civil, Comercial y Contencioso Administrativo",
+    "url_oficial": "https://www.bacn.gov.py/leyes-paraguayas/976/ley-n-154-ley-de-quiebras",
+    "fuente": "BACN",
+    "verificado": true,
+    "orden": 7.0
+  },
+  {
+    "titulo": "Defensa del Consumidor",
+    "numero": "1334/98",
+    "anio": 1998.0,
+    "categoria": "Civil, Comercial y Contencioso Administrativo",
+    "url_oficial": "https://www.bacn.gov.py/leyes-paraguayas/897/ley-n-1334-de-defensa-del-consumidor-y-del-usuario",
+    "fuente": "BACN",
+    "verificado": true,
+    "orden": 8.0
+  },
+  {
+    "titulo": "Arancel de Abogados",
+    "numero": "1376/88",
+    "anio": 1988.0,
+    "categoria": "Civil, Comercial y Contencioso Administrativo",
+    "url_oficial": "https://www.bacn.gov.py/leyes-paraguayas/2444/ley-n-1376-arancel-de-honorarios-de-abogados-y-procuradores",
+    "fuente": "BACN",
+    "verificado": true,
+    "orden": 9.0
+  },
+  {
+    "titulo": "Propiedad Horizontal / Condominio",
+    "numero": "677/60",
+    "anio": 1960.0,
+    "categoria": "Civil, Comercial y Contencioso Administrativo",
+    "url_oficial": "https://www.bacn.gov.py/leyes-paraguayas/980/ley-n-677-sobre-propiedad-por-pisos-y-por-departamentos",
+    "fuente": "BACN",
+    "verificado": true,
+    "orden": 10.0
+  },
+  {
+    "titulo": "Código Penal",
+    "numero": "1160/97",
+    "anio": 1997.0,
+    "categoria": "Penal",
+    "url_oficial": "https://www.bacn.gov.py/leyes-paraguayas/3497/ley-n-1160-codigo-penal",
+    "fuente": "BACN",
+    "verificado": true,
+    "orden": 11.0
+  },
+  {
+    "titulo": "Código Procesal Penal",
+    "numero": "1286/98",
+    "anio": 1998.0,
+    "categoria": "Penal",
+    "url_oficial": "https://www.bacn.gov.py/leyes-paraguayas/203/ley-n-1286-codigo-procesal-penal",
+    "fuente": "BACN",
+    "verificado": true,
+    "orden": 12.0
+  },
+  {
+    "titulo": "Código de Ejecución Penal",
+    "numero": "5162/14",
+    "anio": 2014.0,
+    "categoria": "Penal",
+    "url_oficial": "https://www.bacn.gov.py/leyes-paraguayas/3876/ley-n-5162-codigo-de-ejecucion-penal-para-la-republica-del-paraguay",
+    "fuente": "BACN",
+    "verificado": true,
+    "orden": 13.0
+  },
+  {
+    "titulo": "Ley de Drogas",
+    "numero": "1340/88",
+    "anio": 1988.0,
+    "categoria": "Penal",
+    "url_oficial": "https://www.bacn.gov.py/buscar/buscar?s=1340",
+    "fuente": "BACN",
+    "verificado": true,
+    "orden": 14.0
+  },
+  {
+    "titulo": "Protección Integral a Mujeres",
+    "numero": "5777/16",
+    "anio": 2016.0,
+    "categoria": "Penal",
+    "url_oficial": "https://www.bacn.gov.py/leyes-paraguayas/8356/ley-n-5777-de-proteccion-integral-a-las-mujeres-contra-toda-forma-de-violencia",
+    "fuente": "BACN",
+    "verificado": true,
+    "orden": 15.0
+  },
+  {
+    "titulo": "Lavado de Activos",
+    "numero": "1015/97",
+    "anio": 1997.0,
+    "categoria": "Penal",
+    "url_oficial": "https://www.bacn.gov.py/leyes-paraguayas/988/ley-n-1015-previene-y-reprime-los-actos-ilicitos-destinados-a-la-legitimacion-de-dinero-o-bienes",
+    "fuente": "BACN",
+    "verificado": true,
+    "orden": 16.0
+  },
+  {
+    "titulo": "Código del Trabajo",
+    "numero": "213/93",
+    "anio": 1993.0,
+    "categoria": "Laboral",
+    "url_oficial": "https://www.bacn.gov.py/leyes-paraguayas/2608/ley-n-213-establece-el-codigo-del-trabajo",
+    "fuente": "BACN",
+    "verificado": true,
+    "orden": 17.0
+  },
+  {
+    "titulo": "Teletrabajo",
+    "numero": "6738/21",
+    "anio": 2021.0,
+    "categoria": "Laboral",
+    "url_oficial": "https://www.bacn.gov.py/leyes-paraguayas/9582/ley-n-6738-establece-la-modalidad-del-teletrabajo-en-relacion-de-dependencia",
+    "fuente": "BACN",
+    "verificado": true,
+    "orden": 18.0
+  },
+  {
+    "titulo": "Empleo Doméstico",
+    "numero": "5407/15",
+    "anio": 2015.0,
+    "categoria": "Laboral",
+    "url_oficial": "https://www.bacn.gov.py/leyes-paraguayas/4392/ley-n-5407-del-trabajo-domestico",
+    "fuente": "BACN",
+    "verificado": true,
+    "orden": 19.0
+  },
+  {
+    "titulo": "Código de la Niñez y Adolescencia",
+    "numero": "1680/01",
+    "anio": 2001.0,
+    "categoria": "Niñez y Adolescencia",
+    "url_oficial": "https://www.bacn.gov.py/leyes-paraguayas/5261/ley-n-1680-codigo-de-la-ninez-y-la-adolescencia",
+    "fuente": "BACN",
+    "verificado": true,
+    "orden": 20.0
+  },
+  {
+    "titulo": "Ley de Adopciones",
+    "numero": "6486/20",
+    "anio": 2020.0,
+    "categoria": "Niñez y Adolescencia",
+    "url_oficial": "https://www.bacn.gov.py/leyes-paraguayas/9165/ley-n-6486-de-promocion-y-proteccion-del-derecho-de-ninos-ninas-y-adolescentes-a-vivir-en-familia-que-regula-las-medidas-de-cuidados-alternativos-y-la-adopcion",
+    "fuente": "BACN",
+    "verificado": true,
+    "orden": 21.0
+  },
+  {
+    "titulo": "Mayoría de Edad",
+    "numero": "2169/03",
+    "anio": 2003.0,
+    "categoria": "Niñez y Adolescencia",
+    "url_oficial": "https://www.bacn.gov.py/leyes-paraguayas/4845/ley-n-2169-establece-la-mayoria-de-edad",
+    "fuente": "BACN",
+    "verificado": true,
+    "orden": 22.0
+  },
+  {
+    "titulo": "Código Electoral",
+    "numero": "834/96",
+    "anio": 1996.0,
+    "categoria": "Electoral y Constitucional",
+    "url_oficial": "https://www.bacn.gov.py/leyes-paraguayas/2346/ley-n-834-establece-el-codigo-electoral-paraguayo",
+    "fuente": "BACN",
+    "verificado": true,
+    "orden": 23.0
+  },
+  {
+    "titulo": "Organización de la Corte Suprema de Justicia",
+    "numero": "609/95",
+    "anio": 1995.0,
+    "categoria": "Electoral y Constitucional",
+    "url_oficial": "https://www.bacn.gov.py/leyes-paraguayas/2333/ley-n-6091995-organiza-la-corte-suprema-de-justicia",
+    "fuente": "BACN",
+    "verificado": true,
+    "orden": 24.0
+  },
+  {
+    "titulo": "Acción de Amparo",
+    "numero": "Art. 134 CN / Ley 609/95",
+    "anio": 1992.0,
+    "categoria": "Electoral y Constitucional",
+    "url_oficial": "https://www.bacn.gov.py/leyes-paraguayas/9580/constitucion-de-la-republica-del-paraguay",
+    "fuente": "BACN",
+    "verificado": true,
+    "orden": 25.0
+  },
+  {
+    "titulo": "Reforma Código Civil — Divorcio / Filiación",
+    "numero": "45/91",
+    "anio": 1991.0,
+    "categoria": "Multi-fueros indispensables",
+    "url_oficial": "https://www.bacn.gov.py/leyes-paraguayas/689/ley-n-45-establece-el-divorcio-vincular-del-matrimonio",
+    "fuente": "BACN",
+    "verificado": true,
+    "orden": 26.0
+  },
+  {
+    "titulo": "Registro Automotor",
+    "numero": "608/95",
+    "anio": 1995.0,
+    "categoria": "Multi-fueros indispensables",
+    "url_oficial": "https://www.bacn.gov.py/leyes-paraguayas/2357/ley-n-608-crea-el-sistema-de-matriculacion-y-la-cedula-del-automotor",
+    "fuente": "BACN",
+    "verificado": true,
+    "orden": 27.0
+  },
+  {
+    "titulo": "Marcas",
+    "numero": "1294/98",
+    "anio": 1998.0,
+    "categoria": "Multi-fueros indispensables",
+    "url_oficial": "https://www.bacn.gov.py/leyes-paraguayas/862/ley-n-1294-de-marcas",
+    "fuente": "BACN",
+    "verificado": true,
+    "orden": 28.0
+  }
+]
