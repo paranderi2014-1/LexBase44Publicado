@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es" class="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Centro de ayuda legal — LexIAParaguay</title>
+    <meta name="description" content="Guías verificadas de derechos laborales, familia, consumo, arrendamientos, niñez, violencia y trámites." />
+    <meta name="theme-color" content="#0F1F33" />
+    <link rel="icon" type="image/png" href="assets/img/app_logo.png" />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/pages.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body data-requires-auth="true" data-page="ciudadano-ayuda">
+    <div data-header></div>
+
+    <main class="page page-narrow">
+      <a class="btn btn-ghost btn-sm" href="ciudadano.html" style="margin-bottom: 10px">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19-7-7 7-7" /><path d="M19 12H5" /></svg>
+        Espacio ciudadano
+      </a>
+
+      <section class="hero" style="margin-bottom: 18px">
+        <span class="eyebrow pill pill-celeste">Centro de ayuda legal</span>
+        <h1 style="margin-top: 10px">Guías verificadas</h1>
+        <p style="margin-top: 8px">
+          Derechos laborales, familia, consumo, arrendamientos, niñez, violencia y trámites estatales,
+          explicados en lenguaje claro.
+        </p>
+      </section>
+
+      <section class="card card-pad">
+        <div data-guides></div>
+      </section>
+
+      <div class="alert" style="margin-top: 14px">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /><path d="M12 16v-4" /><path d="M12 8h.01" /></svg>
+        <span>
+          Estas guías son informativas: requieren revisión de un profesional antes de presentar
+          escritos.
+        </span>
+      </div>
+    </main>
+
+    <div data-footer></div>
+    <script type="module" src="assets/js/app.js"></script>
+    <script type="module" src="assets/js/ciudadano-ayuda.js"></script>
+  </body>
+</html>

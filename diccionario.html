@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es" class="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Diccionario Jurídico — LexIAParaguay</title>
+    <meta name="description" content="489 términos jurídicos paraguayos con definición y búsqueda por letra." />
+    <meta name="theme-color" content="#0F1F33" />
+    <link rel="icon" type="image/png" href="assets/img/app_logo.png" />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/pages.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body data-requires-auth="true" data-page="diccionario">
+    <div data-header></div>
+
+    <main class="page page-narrow">
+      <section class="hero" style="margin-bottom: 18px">
+        <span class="eyebrow pill">Diccionario jurídico</span>
+        <h1 style="margin-top: 10px">Diccionario Jurídico Paraguayo</h1>
+        <p style="margin-top: 8px">
+          <span data-count>—</span> términos con definición, ordenados por letra. Buscá por palabra o
+          filtrá por inicial.
+        </p>
+      </section>
+
+      <div class="card card-pad stack">
+        <div class="dic-search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" /></svg>
+          <input class="input" type="search" placeholder="Buscar término o definición…" data-search aria-label="Buscar término" />
+        </div>
+        <div class="az-bar" data-az></div>
+        <div class="row-between">
+          <span class="dic-count" data-result-count>—</span>
+          <button class="btn btn-ghost btn-sm" type="button" data-reset>Limpiar filtros</button>
+        </div>
+      </div>
+
+      <div class="card card-pad" style="margin-top: 14px">
+        <div class="term-list" data-list></div>
+        <div class="empty hidden" data-empty>
+          <span>No encontramos términos con ese criterio.</span>
+        </div>
+      </div>
+    </main>
+
+    <div data-footer></div>
+    <script type="module" src="assets/js/app.js"></script>
+    <script type="module" src="assets/js/diccionario.js"></script>
+  </body>
+</html>

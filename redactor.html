@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es" class="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Redactor Judicial — LexIAParaguay</title>
+    <meta name="description" content="Plantillas de escritos judiciales paraguayos listas para autocompletar." />
+    <meta name="theme-color" content="#0F1F33" />
+    <link rel="icon" type="image/png" href="assets/img/app_logo.png" />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/pages.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body data-requires-auth="true" data-page="redactor">
+    <div data-header></div>
+
+    <main class="page">
+      <section class="hero" style="margin-bottom: 18px">
+        <span class="eyebrow pill pill-oro">Redactor judicial · Pro</span>
+        <h1 style="margin-top: 10px">Plantillas de documentos comunes</h1>
+        <p style="margin-top: 8px">
+          <span data-count>—</span> plantillas listas para autocompletar. Completá los campos y el
+          escrito se arma solo.
+        </p>
+      </section>
+
+      <div class="red-grid">
+        <aside class="card card-pad stack">
+          <div class="field">
+            <label for="buscar">Buscar plantilla</label>
+            <input class="input" id="buscar" type="search" placeholder="Demanda, amparo, alimentos…" data-search />
+          </div>
+          <div class="tpl-list" data-tpl-list></div>
+        </aside>
+
+        <section class="card card-pad stack">
+          <div class="row-between wrap">
+            <div style="min-width:0">
+              <p class="card-title" data-tpl-title>Elegí una plantilla</p>
+              <p class="tiny muted" data-tpl-meta>Seleccioná un modelo del listado de la izquierda.</p>
+            </div>
+            <div class="doc-toolbar">
+              <button class="btn btn-outline btn-sm" type="button" data-copy>Copiar</button>
+              <button class="btn btn-outline btn-sm" type="button" data-print>Imprimir</button>
+              <button class="btn btn-outline btn-sm" type="button" data-download>Descargar</button>
+            </div>
+          </div>
+
+          <div data-fields class="grid g2"></div>
+
+          <div class="field">
+            <label for="doc">Escrito</label>
+            <textarea class="doc-editor" id="doc" data-doc spellcheck="true" placeholder="El escrito aparecerá acá…"></textarea>
+          </div>
+
+          <p class="tiny muted">
+            Modelo orientativo. Verificá la competencia, los plazos y la normativa vigente antes de
+            presentarlo.
+          </p>
+        </section>
+      </div>
+    </main>
+
+    <div data-footer></div>
+    <script type="module" src="assets/js/app.js"></script>
+    <script type="module" src="assets/js/redactor.js"></script>
+  </body>
+</html>

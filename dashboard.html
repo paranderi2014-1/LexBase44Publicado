@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="es" class="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Dashboard — LexIAParaguay</title>
+    <meta name="description" content="Panel jurídico: plazos, expedientes, chat legal, biblioteca y diccionario." />
+    <meta name="theme-color" content="#0F1F33" />
+    <link rel="icon" type="image/png" href="assets/img/app_logo.png" />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/pages.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body data-requires-auth="true" data-page="dashboard">
+    <div data-header></div>
+
+    <main class="page">
+      <section class="dash-hero">
+        <article class="card dash-hero-main">
+          <span class="eyebrow pill pill-oro">Portal seguro judicial</span>
+          <h1 data-greeting>Buen día</h1>
+          <p class="muted">
+            Tu panel jurídico reúne el chat legal con fuentes oficiales, la calculadora de plazos del
+            art. 148 CPC, el visor de expedientes y el redactor judicial.
+          </p>
+          <div class="row wrap">
+            <a class="btn btn-primary" href="chat.html">Abrir Chat</a>
+            <a class="btn btn-outline" href="expedientes.html">Analizar Expediente</a>
+            <a class="btn btn-ghost" href="calculadora.html">Calculadora Plazos 2026</a>
+          </div>
+          <div class="row wrap" style="gap: 8px; margin-top: 4px">
+            <span class="pill pill-exito">Datos protegidos por secreto profesional</span>
+            <span class="pill">Cita exacta de Códigos paraguayos con fuente oficial</span>
+          </div>
+        </article>
+
+        <aside class="card dash-hero-side">
+          <div class="row-between">
+            <span class="eyebrow">Contacto en tiempo real</span>
+            <span class="pill pill-exito">Portal seguro</span>
+          </div>
+          <div>
+            <p class="eyebrow">Hora oficial Paraguay</p>
+            <p class="dash-clock" data-clock>--:--:--</p>
+            <p class="tiny muted" data-clock-date>America/Asunción</p>
+          </div>
+          <a class="btn btn-wa btn-block" href="https://wa.me/595983649896" target="_blank" rel="noopener">
+            Agendar consulta · respuesta en 15 min
+          </a>
+          <p class="tiny muted">+595 983 649 896 · Abg. Cristhian Paranderi</p>
+        </aside>
+      </section>
+
+      <section class="section">
+        <div class="dash-tools">
+          <a class="tool-card" href="chat.html">
+            <span class="tc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /></svg></span>
+            <h3>Chat Ley Py</h3>
+            <p>Consultas jurídicas con cita de fuentes oficiales.</p>
+          </a>
+          <a class="tool-card" href="calculadora.html">
+            <span class="tc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4" /><path d="M16 2v4" /><rect width="18" height="18" x="3" y="4" rx="2" /><path d="M3 10h18" /></svg></span>
+            <h3>Calculadora de Plazos</h3>
+            <p>Art. 148 CPC, feriados CSJ y hora límite 18:00.</p>
+          </a>
+          <a class="tool-card" href="expedientes.html">
+            <span class="tc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" /><path d="M14 2v4a2 2 0 0 0 2 2h4" /><path d="M16 13H8" /><path d="M16 17H8" /></svg></span>
+            <h3>Visor de Expedientes</h3>
+            <p>Análisis, movimientos y vencimientos por causa.</p>
+          </a>
+          <a class="tool-card" href="redactor.html">
+            <span class="tc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9" /><path d="M16.376 3.622a1 1 0 0 1 3.002 3.002L7.368 18.635a2 2 0 0 1-.855.506l-2.872.838a.5.5 0 0 1-.62-.62l.838-2.872a2 2 0 0 1 .506-.854z" /></svg></span>
+            <h3>Redactor Judicial</h3>
+            <p>Diez plantillas listas para autocompletar.</p>
+          </a>
+          <a class="tool-card" href="biblioteca.html">
+            <span class="tc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v14" /><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" /></svg></span>
+            <h3>Biblioteca</h3>
+            <p>Legislación vigente verificada en la BACN.</p>
+          </a>
+          <a class="tool-card" href="diccionario.html">
+            <span class="tc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" /></svg></span>
+            <h3>Diccionario Jurídico</h3>
+            <p><span data-count-terminos>—</span> términos con definición y letra.</p>
+          </a>
+        </div>
+      </section>
+
+      <section class="section dash-cols">
+        <article class="card">
+          <div class="card-head">
+            <div>
+              <p class="card-title">Próximos vencimientos</p>
+              <p class="tiny muted">Plazos guardados desde la calculadora</p>
+            </div>
+            <a class="btn btn-outline btn-sm" href="calculadora.html">Agregar</a>
+          </div>
+          <div class="card-body" data-vencimientos>
+            <p class="small muted">
+              Analizá un expediente o cargá la fecha de próximo vencimiento para verlo acá.
+            </p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <div>
+              <p class="card-title">Actividad reciente</p>
+              <p class="tiny muted">Movimientos registrados en tus expedientes</p>
+            </div>
+            <a class="btn btn-outline btn-sm" href="expedientes.html">Ir al visor</a>
+          </div>
+          <div class="card-body" data-actividad>
+            <p class="small muted">Aún no hay movimientos registrados en tus expedientes.</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="section">
+        <div class="grid g4">
+          <div class="stat"><span class="n" data-count-terminos>—</span><span class="l">Términos jurídicos</span></div>
+          <div class="stat"><span class="n" data-count-normas>—</span><span class="l">Normas en biblioteca</span></div>
+          <div class="stat"><span class="n" data-count-plantillas>—</span><span class="l">Plantillas judiciales</span></div>
+          <div class="stat"><span class="n" data-count-expedientes>0</span><span class="l">Expedientes guardados</span></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <article class="card">
+          <div class="card-head">
+            <div>
+              <p class="card-title">FAQ funcional</p>
+              <p class="tiny muted">Buscá tu duda y desplegá la respuesta al instante.</p>
+            </div>
+          </div>
+          <div class="card-body stack">
+            <input class="input" type="search" placeholder="Buscar pregunta…" data-faq-search />
+            <div data-faq-list></div>
+            <p class="small muted hidden" data-faq-empty></p>
+          </div>
+          <div class="card-foot row-between">
+            <span class="tiny muted">¿No encontraste tu duda? Chatea con LexIA</span>
+            <a class="btn btn-primary btn-sm" href="chat.html">Preguntar a la Ley Py</a>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <div data-footer></div>
+    <script type="module" src="assets/js/app.js"></script>
+    <script type="module" src="assets/js/dashboard.js"></script>
+  </body>
+</html>

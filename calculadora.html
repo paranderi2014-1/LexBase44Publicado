@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="es" class="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Calculadora de Plazos 2026 — LexIAParaguay</title>
+    <meta
+      name="description"
+      content="Calculá vencimientos procesales según el art. 148 CPC con feriados oficiales de la CSJ. Excluye sábados, domingos y feriados."
+    />
+    <meta name="theme-color" content="#0F1F33" />
+    <link rel="icon" type="image/png" href="assets/img/app_logo.png" />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/pages.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body data-requires-auth="true" data-page="calculadora">
+    <div data-header></div>
+
+    <main class="page">
+      <section class="hero" style="margin-bottom: 18px">
+        <div class="row-between wrap">
+          <div>
+            <span class="eyebrow pill pill-oro">Código Procesal Civil · Art. 148</span>
+            <h1 style="margin-top: 10px">Calculadora Plazos 2026</h1>
+            <p style="margin-top: 8px">
+              Calcula vencimientos según art. 148 CPC · Feriados oficiales CSJ. Excluye sábados,
+              domingos y feriados.
+            </p>
+          </div>
+          <div class="card card-pad" style="min-width: 190px">
+            <p class="eyebrow">Reloj oficial Paraguay</p>
+            <p class="dash-clock" data-clock style="font-size: 1.5rem">--:--:--</p>
+            <p class="tiny muted" data-clock-date>America/Asunción</p>
+          </div>
+        </div>
+      </section>
+
+      <div class="calc-grid">
+        <form class="card card-pad calc-form" data-calc-form>
+          <div class="field">
+            <label for="fecha">Fecha de notificación</label>
+            <input class="input" type="date" id="fecha" name="fecha" required />
+            <span class="hint">El plazo empieza a correr el día hábil siguiente.</span>
+          </div>
+
+          <div class="field">
+            <label>Tipo de plazo</label>
+            <div class="seg" role="group" aria-label="Tipo de plazo">
+              <button type="button" data-tipo="habiles" aria-pressed="true">Días hábiles (art. 148 CPC)</button>
+              <button type="button" data-tipo="corridos" aria-pressed="false">Días corridos</button>
+              <button type="button" data-tipo="horas" aria-pressed="false">Plazo en horas</button>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="dias">Cantidad de días</label>
+            <input class="input" type="number" id="dias" name="dias" min="1" max="365" value="5" required />
+          </div>
+
+          <div class="field">
+            <label for="referencia">Referencia del vencimiento (opcional)</label>
+            <input class="input" id="referencia" name="referencia" type="text" placeholder="Contestación de demanda — Banco X c/ …" />
+          </div>
+
+          <button class="btn btn-primary btn-lg" type="submit">Calcular</button>
+          <p class="tiny muted">
+            Los plazos se computan en días hábiles, sin sábados, domingos, feriados ni asuetos, y
+            vencen a las 18:00 hs del último día.
+          </p>
+        </form>
+
+        <section class="card result-card" data-result>
+          <div class="row-between">
+            <span class="eyebrow">Resultado</span>
+            <span class="pill" data-urgencia>Sin calcular</span>
+          </div>
+          <div>
+            <p class="tiny muted">Vencimiento</p>
+            <p class="result-date" data-result-date>—</p>
+            <p class="small muted" data-result-detail>Ingresá la fecha de notificación y la cantidad de días.</p>
+          </div>
+
+          <div class="countdown" data-countdown hidden>
+            <div><div class="v" data-cd-d>—</div><div class="k">Días</div></div>
+            <div><div class="v" data-cd-h>—</div><div class="k">Horas</div></div>
+            <div><div class="v" data-cd-m>—</div><div class="k">Min</div></div>
+            <div><div class="v" data-cd-s>—</div><div class="k">Seg</div></div>
+          </div>
+
+          <div class="stack-sm" data-result-actions hidden>
+            <button class="btn btn-outline btn-block" type="button" data-save>
+              Guardar y activar recordatorio
+            </button>
+            <div class="row wrap" style="gap: 8px">
+              <button class="btn btn-outline btn-sm" type="button" data-ics>Descargar .ics</button>
+              <a class="btn btn-outline btn-sm" data-gcal target="_blank" rel="noopener">Guardar en Google Calendar</a>
+              <a class="btn btn-outline btn-sm" data-wa target="_blank" rel="noopener">Notificar por WhatsApp</a>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <section class="section grid g2">
+        <article class="card">
+          <div class="card-head">
+            <p class="card-title">Feriados y asuetos 2026 aplicados</p>
+            <span class="pill" data-count-feriados>—</span>
+          </div>
+          <div class="card-body" data-feriados></div>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <p class="card-title">Mis próximos vencimientos</p>
+            <a class="btn btn-outline btn-sm" href="dashboard.html">Ver panel</a>
+          </div>
+          <div class="card-body" data-mis-vencimientos></div>
+        </article>
+      </section>
+    </main>
+
+    <div data-footer></div>
+    <script type="module" src="assets/js/app.js"></script>
+    <script type="module" src="assets/js/calculadora.js"></script>
+  </body>
+</html>

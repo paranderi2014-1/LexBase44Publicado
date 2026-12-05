@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es" class="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Usuarios y roles — LexIAParaguay</title>
+    <meta name="description" content="Administración de usuarios y roles: administrador, abogado y ciudadano." />
+    <meta name="theme-color" content="#0F1F33" />
+    <link rel="icon" type="image/png" href="assets/img/app_logo.png" />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/pages.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body data-requires-auth="true" data-page="usuarios">
+    <div data-header></div>
+
+    <main class="page page-narrow">
+      <section class="hero" style="margin-bottom: 18px">
+        <span class="eyebrow pill">Administración</span>
+        <h1 style="margin-top: 10px">Usuarios y roles</h1>
+        <p style="margin-top: 8px">
+          Tres roles: <strong>Administrador</strong> (acceso total), <strong>Abogado</strong> (accede a
+          sus casos y clientes) y <strong>Ciudadano</strong> (orientación, reclamos y documentos).
+        </p>
+      </section>
+
+      <div class="grid g2">
+        <section class="card">
+          <div class="card-head">
+            <div>
+              <p class="card-title">Usuarios</p>
+              <p class="tiny muted">Tu cuenta y las invitaciones de este navegador</p>
+            </div>
+          </div>
+          <div class="card-body" data-users></div>
+        </section>
+
+        <section class="card card-pad stack">
+          <p class="card-title">Invitar a un profesional</p>
+          <form class="stack-sm" data-invite-form>
+            <div class="field">
+              <label for="invite-email">Correo electrónico</label>
+              <input class="input" id="invite-email" name="email" type="email" placeholder="colega@estudio.com.py" required />
+            </div>
+            <div class="field">
+              <label for="invite-rol">Rol</label>
+              <select class="select" id="invite-rol" name="rol">
+                <option value="abogado">Abogado</option>
+                <option value="ciudadano">Ciudadano</option>
+                <option value="administrador">Administrador</option>
+              </select>
+            </div>
+            <button class="btn btn-primary" type="submit">Invitar</button>
+            <p class="tiny muted">
+              En esta reconstrucción la invitación queda registrada localmente: el envío de correo
+              requiere el backend original.
+            </p>
+          </form>
+        </section>
+      </div>
+
+      <section class="section">
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <p class="card-title">Roles y permisos</p>
+              <p class="tiny muted">Tres roles: administrador (acceso total), abogado (sus casos y clientes) y ciudadano (orientación, reclamos y documentos).</p>
+            </div>
+          </div>
+          <div class="card-body" style="overflow-x:auto">
+            <table class="table">
+              <thead>
+                <tr><th>Rol</th><th>Expedientes</th><th>Redactor</th><th>Biblioteca</th><th>Usuarios</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>Administrador</strong></td><td>Todos</td><td>Sí</td><td>Sí</td><td>Sí</td></tr>
+                <tr><td><strong>Abogado</strong></td><td>Sus casos</td><td>Sí</td><td>Sí</td><td>No</td></tr>
+                <tr><td><strong>Ciudadano</strong></td><td>No</td><td>Modelos básicos</td><td>Sí</td><td>No</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div data-footer></div>
+    <script type="module" src="assets/js/app.js"></script>
+    <script type="module" src="assets/js/usuarios.js"></script>
+  </body>
+</html>

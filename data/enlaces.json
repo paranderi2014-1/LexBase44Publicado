@@ -1,0 +1,62 @@
+[
+  {
+    "grupo": "Portales oficiales",
+    "items": [
+      {
+        "nombre": "Poder Judicial",
+        "descripcion": "Noticias, acordadas y servicios del Poder Judicial.",
+        "url": "https://www.pj.gov.py/"
+      },
+      {
+        "nombre": "Portal de la Corte Suprema",
+        "descripcion": "Sala de prensa, circulares y novedades de la CSJ.",
+        "url": "https://www.csj.gov.py/portal"
+      }
+    ]
+  },
+  {
+    "grupo": "Sistemas y consultas CSJ",
+    "items": [
+      {
+        "nombre": "Ingresos judiciales",
+        "descripcion": "Consulta de ingresos y movimientos de expedientes.",
+        "url": "https://apps.csj.gov.py/ingresos-judiciales"
+      },
+      {
+        "nombre": "Gestión judicial",
+        "descripcion": "Mesas de entrada, turnos y gestión de causas.",
+        "url": "https://www.csj.gov.py/gestion/"
+      },
+      {
+        "nombre": "Jurisprudencia",
+        "descripcion": "Fallos y precedentes de las salas de la CSJ.",
+        "url": "https://www.csj.gov.py/jurisprudencia/"
+      },
+      {
+        "nombre": "Legislación",
+        "descripcion": "Base legislativa oficial de la República.",
+        "url": "https://www.csj.gov.py/legislacion/"
+      },
+      {
+        "nombre": "Acceso a sistemas",
+        "descripcion": "Ingreso con usuario a los sistemas de la Corte.",
+        "url": "https://apps.csj.gov.py/login"
+      }
+    ]
+  },
+  {
+    "grupo": "Catastro",
+    "items": [
+      {
+        "nombre": "Servicio Nacional de Catastro",
+        "descripcion": "Información catastral y trámites del SNC.",
+        "url": "https://www.catastro.gov.py/"
+      },
+      {
+        "nombre": "Catastro en línea",
+        "descripcion": "Consultas y servicios en línea del catastro.",
+        "url": "https://www.catastro.gov.py/servicio-linea/#!/"
+      }
+    ]
+  }
+]

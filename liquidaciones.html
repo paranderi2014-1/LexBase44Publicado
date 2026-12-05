@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es" class="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Liquidación Laboral — LexIAParaguay</title>
+    <meta
+      name="description"
+      content="Calculadora de liquidación laboral conforme a los artículos 87, 91, 218 y 243 del Código del Trabajo paraguayo."
+    />
+    <meta name="theme-color" content="#0F1F33" />
+    <link rel="icon" type="image/png" href="assets/img/app_logo.png" />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/pages.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body data-requires-auth="true" data-page="liquidaciones">
+    <div data-header></div>
+
+    <main class="page">
+      <section class="hero" style="margin-bottom: 18px">
+        <span class="eyebrow pill pill-oro">Liquidación laboral</span>
+        <h1 style="margin-top: 10px">Calculadora de liquidación</h1>
+        <p style="margin-top: 8px">
+          Preaviso, indemnización, vacaciones y aguinaldo conforme al Código del Trabajo.
+        </p>
+      </section>
+
+      <div class="liq-grid">
+        <form class="card card-pad stack" data-liq-form>
+          <div class="field">
+            <label for="salario">Salario mensual (Gs.)</label>
+            <input class="input" id="salario" name="salario" type="number" min="0" step="1000" value="4500000" required />
+          </div>
+          <div class="field">
+            <label for="ingreso">Fecha de ingreso</label>
+            <input class="input" id="ingreso" name="ingreso" type="date" value="2023-03-15" required />
+          </div>
+          <div class="field">
+            <label for="egreso">Fecha de egreso</label>
+            <input class="input" id="egreso" name="egreso" type="date" value="2026-10-31" required />
+          </div>
+          <div class="field">
+            <label for="motivo">Motivo del cese</label>
+            <select class="select" id="motivo" name="motivo">
+              <option value="despido">Despido injustificado</option>
+              <option value="renuncia">Renuncia / retiro voluntario</option>
+            </select>
+          </div>
+          <button class="btn btn-primary btn-lg" type="submit">Calcular liquidación</button>
+          <p class="tiny muted">
+            Cálculo orientativo: salario diario = salario mensual / 30. No incluye salarios
+            adeudados, comisiones ni adicionales.
+          </p>
+        </form>
+
+        <section class="card" data-liq-result>
+          <div class="card-head">
+            <div>
+              <p class="card-title">Liquidación estimada</p>
+              <p class="tiny muted" data-antiguedad>Completá salario y fechas para ver la liquidación.</p>
+            </div>
+            <button class="btn btn-outline btn-sm" type="button" data-pdf>Descargar</button>
+          </div>
+          <div class="card-body" data-items>
+            <div class="empty">
+              <span>Sin datos para calcular.</span>
+            </div>
+          </div>
+          <div class="card-foot">
+            <div class="liq-total">
+              <p class="eyebrow">Total estimado</p>
+              <p class="n" data-total>Gs. 0</p>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <section class="section">
+        <div class="card card-pad stack">
+          <span class="eyebrow">Base legal aplicada</span>
+          <ul class="check-list">
+            <li><strong>Art. 87 CT</strong> — preaviso: 30 días (hasta 1 año), 45 (1 a 5), 60 (5 a 10), 90 (más de 10).</li>
+            <li><strong>Art. 91 CT</strong> — indemnización: 15 salarios diarios por año de servicio o fracción mayor a 6 meses.</li>
+            <li><strong>Art. 218 CT</strong> — vacaciones: 12 días hábiles (hasta 5 años), 18 (5 a 10), 30 (más de 10), proporcionales.</li>
+            <li><strong>Art. 243 CT</strong> — aguinaldo: proporcional a los meses devengados del año.</li>
+          </ul>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <div data-footer></div>
+    <script type="module" src="assets/js/app.js"></script>
+    <script type="module" src="assets/js/liquidaciones.js"></script>
+  </body>
+</html>
