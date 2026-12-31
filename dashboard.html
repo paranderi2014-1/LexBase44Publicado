@@ -3,149 +3,106 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>Dashboard — LexIAParaguay</title>
-    <meta name="description" content="Panel jurídico: plazos, expedientes, chat legal, biblioteca y diccionario." />
-    <meta name="theme-color" content="#0F1F33" />
+    <title>Panel principal — LexIAParaguay</title>
+    <meta name="description" content="Plataforma de inteligencia jurídica paraguaya: investigación, legislación, expedientes y redacción." />
+    <meta name="theme-color" content="#101d30" />
     <link rel="icon" type="image/png" href="assets/img/app_logo.png" />
     <link rel="stylesheet" href="assets/css/base.css" />
     <link rel="stylesheet" href="assets/css/pages.css" />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet" />
   </head>
   <body data-requires-auth="true" data-page="dashboard">
     <div data-header></div>
-
-    <main class="page">
-      <section class="dash-hero">
-        <article class="card dash-hero-main">
-          <span class="eyebrow pill pill-oro">Portal seguro judicial</span>
-          <h1 data-greeting>Buen día</h1>
-          <p class="muted">
-            Tu panel jurídico reúne el chat legal con fuentes oficiales, la calculadora de plazos del
-            art. 148 CPC, el visor de expedientes y el redactor judicial.
-          </p>
-          <div class="row wrap">
-            <a class="btn btn-primary" href="chat.html">Abrir Chat</a>
-            <a class="btn btn-outline" href="expedientes.html">Analizar Expediente</a>
-            <a class="btn btn-ghost" href="calculadora.html">Calculadora Plazos 2026</a>
+    <main class="page dashboard-page">
+      <section class="lexia-welcome">
+        <div class="lexia-welcome-copy">
+          <span class="lexia-kicker">DERECHO DE LA REPÚBLICA DEL PARAGUAY</span>
+          <h1 data-greeting>Tu práctica jurídica,<br /><em>con mayor claridad.</em></h1>
+          <p>Investigá, analizá y redactá con herramientas jurídicas reunidas en un solo espacio de trabajo.</p>
+          <div class="lexia-actions">
+            <a class="btn btn-primary" href="chat.html">Abrir consultor jurídico <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-outline" href="expedientes.html">Analizar expediente</a>
           </div>
-          <div class="row wrap" style="gap: 8px; margin-top: 4px">
-            <span class="pill pill-exito">Datos protegidos por secreto profesional</span>
-            <span class="pill">Cita exacta de Códigos paraguayos con fuente oficial</span>
-          </div>
-        </article>
-
-        <aside class="card dash-hero-side">
-          <div class="row-between">
-            <span class="eyebrow">Contacto en tiempo real</span>
-            <span class="pill pill-exito">Portal seguro</span>
-          </div>
-          <div>
-            <p class="eyebrow">Hora oficial Paraguay</p>
-            <p class="dash-clock" data-clock>--:--:--</p>
-            <p class="tiny muted" data-clock-date>America/Asunción</p>
-          </div>
-          <a class="btn btn-wa btn-block" href="https://wa.me/595983649896" target="_blank" rel="noopener">
-            Agendar consulta · respuesta en 15 min
-          </a>
-          <p class="tiny muted">+595 983 649 896 · Abg. Cristhian Paranderi</p>
+        </div>
+        <aside class="lexia-welcome-aside">
+          <span class="lexia-aside-label">LEXIA · PARAGUAY</span>
+          <div class="lexia-rule"></div>
+          <p class="lexia-aside-title">Inteligencia jurídica<br />para decisiones mejor fundadas.</p>
+          <div class="lexia-time-label">HORA OFICIAL · ASUNCIÓN</div>
+          <div class="lexia-time" data-clock>--:--:--</div>
+          <div class="lexia-time-date" data-clock-date>America/Asunción</div>
         </aside>
+        <div class="lexia-welcome-watermark" aria-hidden="true">LEX</div>
       </section>
 
-      <section class="section">
-        <div class="dash-tools">
-          <a class="tool-card" href="chat.html">
-            <span class="tc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /></svg></span>
-            <h3>Chat Ley Py</h3>
-            <p>Consultas jurídicas con cita de fuentes oficiales.</p>
+      <section class="lexia-metrics" aria-label="Resumen de actividad">
+        <article class="lexia-metric"><span class="lexia-metric-label">Términos jurídicos</span><strong data-count-terminos>—</strong><span class="lexia-metric-note">Diccionario especializado</span></article>
+        <article class="lexia-metric"><span class="lexia-metric-label">Normas en biblioteca</span><strong data-count-normas>—</strong><span class="lexia-metric-note">Referencias normativas</span></article>
+        <article class="lexia-metric"><span class="lexia-metric-label">Modelos de escritos</span><strong data-count-plantillas>—</strong><span class="lexia-metric-note">Plantillas disponibles</span></article>
+        <article class="lexia-metric"><span class="lexia-metric-label">Expedientes guardados</span><strong data-count-expedientes>0</strong><span class="lexia-metric-note">Registro de esta sesión</span></article>
+      </section>
+
+      <section class="section lexia-section">
+        <div class="lexia-section-heading">
+          <div><span class="lexia-overline">ESPACIO DE TRABAJO</span><h2>Herramientas jurídicas</h2></div>
+          <span class="lexia-section-caption">Acceso directo a tus módulos</span>
+        </div>
+        <div class="lexia-tools">
+          <a class="lexia-tool lexia-tool-featured" href="chat.html">
+            <span class="lexia-tool-number">01 / INVESTIGACIÓN</span><span class="lexia-tool-icon">§</span>
+            <h3>Chat Ley Py</h3><p>Consultas jurídicas, orientación e identificación de fuentes para profundizar la investigación.</p><span class="lexia-tool-link">Iniciar consulta <b>↗</b></span>
           </a>
-          <a class="tool-card" href="calculadora.html">
-            <span class="tc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4" /><path d="M16 2v4" /><rect width="18" height="18" x="3" y="4" rx="2" /><path d="M3 10h18" /></svg></span>
-            <h3>Calculadora de Plazos</h3>
-            <p>Art. 148 CPC, feriados CSJ y hora límite 18:00.</p>
+          <a class="lexia-tool" href="biblioteca.html">
+            <span class="lexia-tool-number">02 / LEGISLACIÓN</span><span class="lexia-tool-icon">▤</span>
+            <h3>Leyes y biblioteca</h3><p>Explorá el índice normativo y accedé a las referencias oficiales disponibles.</p><span class="lexia-tool-link">Abrir biblioteca <b>↗</b></span>
           </a>
-          <a class="tool-card" href="expedientes.html">
-            <span class="tc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" /><path d="M14 2v4a2 2 0 0 0 2 2h4" /><path d="M16 13H8" /><path d="M16 17H8" /></svg></span>
-            <h3>Visor de Expedientes</h3>
-            <p>Análisis, movimientos y vencimientos por causa.</p>
+          <a class="lexia-tool" href="expedientes.html">
+            <span class="lexia-tool-number">03 / EXPEDIENTES</span><span class="lexia-tool-icon">▧</span>
+            <h3>Visor de expedientes</h3><p>Organizá causas, movimientos y datos relevantes de cada expediente.</p><span class="lexia-tool-link">Ver expedientes <b>↗</b></span>
           </a>
-          <a class="tool-card" href="redactor.html">
-            <span class="tc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9" /><path d="M16.376 3.622a1 1 0 0 1 3.002 3.002L7.368 18.635a2 2 0 0 1-.855.506l-2.872.838a.5.5 0 0 1-.62-.62l.838-2.872a2 2 0 0 1 .506-.854z" /></svg></span>
-            <h3>Redactor Judicial</h3>
-            <p>Diez plantillas listas para autocompletar.</p>
+          <a class="lexia-tool" href="redactor.html">
+            <span class="lexia-tool-number">04 / REDACCIÓN</span><span class="lexia-tool-icon">✎</span>
+            <h3>Redactor judicial</h3><p>Prepará borradores a partir de modelos y campos editables.</p><span class="lexia-tool-link">Redactar documento <b>↗</b></span>
           </a>
-          <a class="tool-card" href="biblioteca.html">
-            <span class="tc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v14" /><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" /></svg></span>
-            <h3>Biblioteca</h3>
-            <p>Legislación vigente verificada en la BACN.</p>
+          <a class="lexia-tool" href="calculadora.html">
+            <span class="lexia-tool-number">05 / CÓMPUTOS</span><span class="lexia-tool-icon">◷</span>
+            <h3>Plazos procesales</h3><p>Calculá vencimientos con calendario y reglas configuradas en la herramienta.</p><span class="lexia-tool-link">Calcular plazo <b>↗</b></span>
           </a>
-          <a class="tool-card" href="diccionario.html">
-            <span class="tc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" /></svg></span>
-            <h3>Diccionario Jurídico</h3>
-            <p><span data-count-terminos>—</span> términos con definición y letra.</p>
+          <a class="lexia-tool" href="liquidaciones.html">
+            <span class="lexia-tool-number">06 / LIQUIDACIONES</span><span class="lexia-tool-icon">⌗</span>
+            <h3>Calculadora laboral</h3><p>Estimá rubros de liquidación laboral con los datos del caso.</p><span class="lexia-tool-link">Abrir calculadora <b>↗</b></span>
+          </a>
+          <a class="lexia-tool" href="diccionario.html">
+            <span class="lexia-tool-number">07 / CONSULTA</span><span class="lexia-tool-icon">⌕</span>
+            <h3>Diccionario jurídico</h3><p>Buscá conceptos y definiciones para orientar tu consulta.</p><span class="lexia-tool-link">Consultar términos <b>↗</b></span>
+          </a>
+          <a class="lexia-tool" href="enlaces-interes.html">
+            <span class="lexia-tool-number">08 / FUENTES</span><span class="lexia-tool-icon">◎</span>
+            <h3>Fuentes oficiales</h3><p>Accedé a portales institucionales y recursos jurídicos externos.</p><span class="lexia-tool-link">Ver enlaces <b>↗</b></span>
           </a>
         </div>
       </section>
 
-      <section class="section dash-cols">
-        <article class="card">
-          <div class="card-head">
-            <div>
-              <p class="card-title">Próximos vencimientos</p>
-              <p class="tiny muted">Plazos guardados desde la calculadora</p>
-            </div>
-            <a class="btn btn-outline btn-sm" href="calculadora.html">Agregar</a>
-          </div>
-          <div class="card-body" data-vencimientos>
-            <p class="small muted">
-              Analizá un expediente o cargá la fecha de próximo vencimiento para verlo acá.
-            </p>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card-head">
-            <div>
-              <p class="card-title">Actividad reciente</p>
-              <p class="tiny muted">Movimientos registrados en tus expedientes</p>
-            </div>
-            <a class="btn btn-outline btn-sm" href="expedientes.html">Ir al visor</a>
-          </div>
-          <div class="card-body" data-actividad>
-            <p class="small muted">Aún no hay movimientos registrados en tus expedientes.</p>
-          </div>
-        </article>
+      <section class="lexia-legal-strip">
+        <div><span class="lexia-overline">MARCO NORMATIVO</span><h2>Legislación paraguaya de referencia</h2><p>Constitución Nacional · Código Civil · Código Procesal Civil · Código del Trabajo · Código Penal y legislación complementaria.</p></div>
+        <a class="btn btn-outline btn-sm" href="biblioteca.html">Consultar biblioteca ↗</a>
       </section>
 
-      <section class="section">
-        <div class="grid g4">
-          <div class="stat"><span class="n" data-count-terminos>—</span><span class="l">Términos jurídicos</span></div>
-          <div class="stat"><span class="n" data-count-normas>—</span><span class="l">Normas en biblioteca</span></div>
-          <div class="stat"><span class="n" data-count-plantillas>—</span><span class="l">Plantillas judiciales</span></div>
-          <div class="stat"><span class="n" data-count-expedientes>0</span><span class="l">Expedientes guardados</span></div>
+      <section class="section lexia-section">
+        <div class="lexia-section-heading"><div><span class="lexia-overline">SEGUIMIENTO</span><h2>Actividad y vencimientos</h2></div></div>
+        <div class="lexia-activity-grid">
+          <article class="card lexia-panel"><div class="card-head"><div><p class="card-title">Próximos vencimientos</p><p class="tiny muted">Plazos guardados desde la calculadora</p></div><a class="btn btn-outline btn-sm" href="calculadora.html">Agregar</a></div><div class="card-body" data-vencimientos><p class="small muted">Todavía no hay vencimientos guardados.</p></div></article>
+          <article class="card lexia-panel"><div class="card-head"><div><p class="card-title">Actividad reciente</p><p class="tiny muted">Movimientos registrados en tus expedientes</p></div><a class="btn btn-outline btn-sm" href="expedientes.html">Abrir visor</a></div><div class="card-body" data-actividad><p class="small muted">Aún no hay movimientos registrados.</p></div></article>
         </div>
       </section>
 
-      <section class="section">
-        <article class="card">
-          <div class="card-head">
-            <div>
-              <p class="card-title">FAQ funcional</p>
-              <p class="tiny muted">Buscá tu duda y desplegá la respuesta al instante.</p>
-            </div>
-          </div>
-          <div class="card-body stack">
-            <input class="input" type="search" placeholder="Buscar pregunta…" data-faq-search />
-            <div data-faq-list></div>
-            <p class="small muted hidden" data-faq-empty></p>
-          </div>
-          <div class="card-foot row-between">
-            <span class="tiny muted">¿No encontraste tu duda? Chatea con LexIA</span>
-            <a class="btn btn-primary btn-sm" href="chat.html">Preguntar a la Ley Py</a>
-          </div>
-        </article>
+      <section class="section lexia-section">
+        <article class="card lexia-panel"><div class="card-head"><div><p class="card-title">Centro de ayuda</p><p class="tiny muted">Respuestas rápidas sobre el uso de LexIAParaguay</p></div><a class="btn btn-outline btn-sm" href="ciudadano-ayuda.html">Ver ayuda</a></div><div class="card-body stack"><input class="input" type="search" placeholder="Buscar pregunta…" data-faq-search /><div data-faq-list></div><p class="small muted hidden" data-faq-empty></p></div><div class="card-foot row-between"><span class="tiny muted">¿Necesitás orientación jurídica?</span><a class="btn btn-primary btn-sm" href="chat.html">Consultar a LexIA</a></div></article>
       </section>
+      <p class="lexia-disclaimer">Las referencias normativas y los resultados deben contrastarse con las publicaciones oficiales y revisarse según las circunstancias del caso.</p>
     </main>
-
     <div data-footer></div>
     <script type="module" src="assets/js/app.js"></script>
     <script type="module" src="assets/js/dashboard.js"></script>
