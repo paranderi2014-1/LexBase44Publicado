@@ -300,3 +300,112 @@
   .doc-editor { min-height: 320px; font-size: 12px; }
   .legal-section h2 { font-size: 1.08rem; }
 }
+
+/* ==========================================================================
+   LEXIA · rediseño editorial del panel principal
+   Mantiene los selectores de datos y los módulos JS existentes.
+   ========================================================================== */
+.dashboard-page { max-width: 1240px; padding-top: 26px; }
+.dashboard-page .lexia-welcome {
+  position: relative; isolation: isolate; overflow: hidden; min-height: 330px;
+  display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(230px, .75fr);
+  align-items: stretch; gap: 30px; padding: clamp(28px, 5vw, 58px);
+  border: 1px solid hsl(var(--border)); border-radius: 22px;
+  color: #f4f6f8;
+  background:
+    radial-gradient(ellipse at 82% 18%, rgba(121,145,171,.23), transparent 34%),
+    radial-gradient(ellipse at 12% 100%, rgba(108,32,49,.24), transparent 42%),
+    linear-gradient(118deg, #0b1728 0%, #14243a 58%, #1d2c40 100%);
+  box-shadow: 0 24px 64px -38px rgba(0,0,0,.8);
+}
+.dashboard-page .lexia-welcome::before {
+  content:""; position:absolute; inset:0; z-index:-1; opacity:.16;
+  background-image:linear-gradient(115deg, transparent 49.8%, rgba(255,255,255,.16) 50%, transparent 50.2%);
+  background-size:72px 72px; mask-image:linear-gradient(90deg,transparent,black);
+}
+.dashboard-page .lexia-welcome-copy { position:relative; z-index:1; max-width:680px; display:flex; flex-direction:column; align-items:flex-start; justify-content:center; gap:18px; }
+.dashboard-page .lexia-kicker,.dashboard-page .lexia-overline { color:#b65b69; font-size:10px; font-weight:800; letter-spacing:.2em; }
+.dashboard-page .lexia-welcome h1 { max-width:700px; color:#f7f8fa; font:600 clamp(2.2rem,5vw,4.15rem)/1.05 "Source Serif 4", Georgia, serif; letter-spacing:-.045em; }
+.dashboard-page .lexia-welcome h1 em { color:#d4dbe3; font-weight:500; }
+.dashboard-page .lexia-welcome-copy > p { max-width:560px; color:rgba(236,241,247,.76); font-size:14px; line-height:1.8; }
+.dashboard-page .lexia-actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:4px; }
+.dashboard-page .lexia-welcome .btn-primary { color:#142238; background:#d8dee5; border-color:#d8dee5; font-weight:800; }
+.dashboard-page .lexia-welcome .btn-outline { color:#f4f6f8; border-color:rgba(231,237,244,.38); background:rgba(255,255,255,.04); }
+.dashboard-page .lexia-welcome-aside { align-self:stretch; position:relative; z-index:1; display:flex; flex-direction:column; justify-content:flex-end; padding:22px 0 4px 26px; border-left:1px solid rgba(220,230,240,.22); }
+.dashboard-page .lexia-aside-label,.dashboard-page .lexia-time-label { color:#aeb9c7; font-size:9px; font-weight:800; letter-spacing:.18em; }
+.dashboard-page .lexia-rule { width:42px; height:2px; background:#a64b5d; margin:22px 0; }
+.dashboard-page .lexia-aside-title { color:#f0f3f6; font:500 1.22rem/1.45 "Source Serif 4",Georgia,serif; }
+.dashboard-page .lexia-time-label { margin-top:38px; }
+.dashboard-page .lexia-time { margin-top:5px; color:#fff; font:600 1.7rem "Plus Jakarta Sans",sans-serif; font-variant-numeric:tabular-nums; letter-spacing:.04em; }
+.dashboard-page .lexia-time-date { color:#aeb9c7; font-size:10px; }
+.dashboard-page .lexia-welcome-watermark { position:absolute; z-index:-1; right:23%; bottom:-.3em; color:rgba(255,255,255,.035); font:700 clamp(9rem,22vw,18rem)/1 "Source Serif 4",serif; letter-spacing:-.1em; pointer-events:none; }
+.dashboard-page .lexia-metrics { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:0; margin:18px 0 38px; border:1px solid hsl(var(--border)); border-radius:16px; background:hsl(var(--card)); overflow:hidden; }
+.dashboard-page .lexia-metric { display:flex; flex-direction:column; gap:5px; padding:18px 22px; min-width:0; }
+.dashboard-page .lexia-metric + .lexia-metric { border-left:1px solid hsl(var(--border)); }
+.dashboard-page .lexia-metric-label { color:hsl(var(--muted-foreground)); font-size:10px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; }
+.dashboard-page .lexia-metric strong { color:hsl(var(--foreground)); font:600 1.85rem "Source Serif 4",Georgia,serif; }
+.dashboard-page .lexia-metric-note { color:hsl(var(--muted-foreground)); font-size:10px; }
+.dashboard-page .lexia-section { gap:18px; }
+.dashboard-page .lexia-section-heading { display:flex; align-items:end; justify-content:space-between; gap:16px; }
+.dashboard-page .lexia-section-heading h2,.dashboard-page .lexia-legal-strip h2 { margin-top:6px; font:600 clamp(1.55rem,3vw,2.1rem)/1.15 "Source Serif 4",Georgia,serif; letter-spacing:-.025em; }
+.dashboard-page .lexia-section-caption { color:hsl(var(--muted-foreground)); font-size:11px; }
+.dashboard-page .lexia-tools { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; }
+.dashboard-page .lexia-tool { min-height:218px; display:flex; flex-direction:column; align-items:flex-start; padding:19px; border:1px solid hsl(var(--border)); border-radius:15px; background:hsl(var(--card)); transition:transform .18s,border-color .18s,box-shadow .18s; }
+.dashboard-page .lexia-tool:hover { transform:translateY(-3px); border-color:hsl(var(--muted-foreground)/.55); box-shadow:var(--shadow-float); }
+.dashboard-page .lexia-tool-featured { background:linear-gradient(145deg,#172940,#0e1b2c); color:#f3f5f8; border-color:#2b3b50; }
+.dashboard-page .lexia-tool-number { color:hsl(var(--muted-foreground)); font-size:9px; font-weight:800; letter-spacing:.15em; }
+.dashboard-page .lexia-tool-featured .lexia-tool-number { color:#b9c4d1; }
+.dashboard-page .lexia-tool-icon { display:grid; place-items:center; width:38px; height:38px; margin:18px 0 12px; border:1px solid hsl(var(--border)); border-radius:11px; color:hsl(var(--muted-foreground)); font:500 22px "Source Serif 4",serif; }
+.dashboard-page .lexia-tool-featured .lexia-tool-icon { color:#dbe2e9; border-color:#526174; }
+.dashboard-page .lexia-tool h3 { font:600 1.12rem "Source Serif 4",Georgia,serif; letter-spacing:-.01em; }
+.dashboard-page .lexia-tool p { margin-top:7px; color:hsl(var(--muted-foreground)); font-size:11.5px; line-height:1.65; }
+.dashboard-page .lexia-tool-featured p { color:#c1cad5; }
+.dashboard-page .lexia-tool-link { display:flex; align-items:center; justify-content:space-between; width:100%; gap:10px; margin-top:auto; padding-top:16px; color:hsl(var(--foreground)); font-size:10.5px; font-weight:800; }
+.dashboard-page .lexia-tool-featured .lexia-tool-link { color:#f5f7f9; }
+.dashboard-page .lexia-tool-link b { color:#a84c5e; font-size:15px; }
+.dashboard-page .lexia-legal-strip { display:flex; align-items:center; justify-content:space-between; gap:24px; margin:34px 0; padding:24px 26px; border:1px solid hsl(var(--border)); border-left:3px solid #9f4355; border-radius:14px; background:hsl(var(--card)); }
+.dashboard-page .lexia-legal-strip h2 { font-size:1.45rem; }
+.dashboard-page .lexia-legal-strip p { max-width:740px; margin-top:8px; color:hsl(var(--muted-foreground)); font-size:12px; line-height:1.7; }
+.dashboard-page .lexia-activity-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+.dashboard-page .lexia-panel { overflow:hidden; }
+.dashboard-page .lexia-disclaimer { margin-top:26px; padding-top:16px; border-top:1px solid hsl(var(--border)); color:hsl(var(--muted-foreground)); font-size:10px; line-height:1.7; text-align:center; }
+html:not(.dark) .dashboard-page .lexia-welcome { background:linear-gradient(118deg,#f2f4f6 0%,#dfe5eb 62%,#cbd4de 100%); color:#142238; }
+html:not(.dark) .dashboard-page .lexia-welcome h1 { color:#142238; }
+html:not(.dark) .dashboard-page .lexia-welcome h1 em { color:#40536a; }
+html:not(.dark) .dashboard-page .lexia-welcome-copy > p { color:#46566a; }
+html:not(.dark) .dashboard-page .lexia-welcome-aside { border-color:rgba(20,34,56,.2); }
+html:not(.dark) .dashboard-page .lexia-aside-label,html:not(.dark) .dashboard-page .lexia-time-label,html:not(.dark) .dashboard-page .lexia-time-date { color:#526176; }
+html:not(.dark) .dashboard-page .lexia-aside-title,html:not(.dark) .dashboard-page .lexia-time { color:#142238; }
+html:not(.dark) .dashboard-page .lexia-tool-featured { background:linear-gradient(145deg,#e5eaf0,#d3dbe4); color:#142238; border-color:#c3ccd6; }
+html:not(.dark) .dashboard-page .lexia-tool-featured .lexia-tool-number,html:not(.dark) .dashboard-page .lexia-tool-featured p { color:#526176; }
+html:not(.dark) .dashboard-page .lexia-tool-featured .lexia-tool-icon { color:#263b54; border-color:#b4c0ce; }
+html:not(.dark) .dashboard-page .lexia-tool-featured .lexia-tool-link { color:#142238; }
+@media(max-width:980px) {
+ .dashboard-page .lexia-welcome { grid-template-columns:1fr; gap:24px; }
+ .dashboard-page .lexia-welcome-aside { padding:18px 0 0; border-left:0; border-top:1px solid rgba(220,230,240,.22); }
+ .dashboard-page .lexia-time-label { margin-top:18px; }
+ .dashboard-page .lexia-tools { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .dashboard-page .lexia-metrics { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .dashboard-page .lexia-metric:nth-child(3) { border-left:0; border-top:1px solid hsl(var(--border)); }
+ .dashboard-page .lexia-metric:nth-child(4) { border-top:1px solid hsl(var(--border)); }
+}
+@media(max-width:640px) {
+ .dashboard-page { padding-top:14px; }
+ .dashboard-page .lexia-welcome { min-height:0; padding:26px 22px; border-radius:16px; }
+ .dashboard-page .lexia-welcome h1 { font-size:2.45rem; }
+ .dashboard-page .lexia-welcome-copy > p { font-size:13px; }
+ .dashboard-page .lexia-actions { width:100%; }
+ .dashboard-page .lexia-actions .btn { width:100%; justify-content:center; }
+ .dashboard-page .lexia-metrics { margin:12px 0 30px; }
+ .dashboard-page .lexia-metric { padding:14px 13px; }
+ .dashboard-page .lexia-metric strong { font-size:1.55rem; }
+ .dashboard-page .lexia-metric-label { font-size:9px; letter-spacing:.08em; }
+ .dashboard-page .lexia-tools { grid-template-columns:1fr; }
+ .dashboard-page .lexia-tool { min-height:190px; }
+ .dashboard-page .lexia-section-heading { align-items:flex-start; flex-direction:column; }
+ .dashboard-page .lexia-section-caption { display:none; }
+ .dashboard-page .lexia-legal-strip,.dashboard-page .lexia-activity-grid { grid-template-columns:1fr; display:grid; }
+ .dashboard-page .lexia-legal-strip { padding:20px; }
+ .dashboard-page .lexia-legal-strip .btn { width:100%; justify-content:center; }
+}
+
