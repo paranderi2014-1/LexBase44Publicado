@@ -163,3 +163,7 @@ html:not(.dark) .dashboard-page .lexia-aside-title,html:not(.dark) .dashboard-pa
   .dashboard-page .lexia-welcome { padding: 24px 20px; }
   .dashboard-page .lexia-welcome h1 { font-size: 2.15rem; }
 }
+/* Las pantallas de autenticación no usan la navegación lateral. */
+@media (min-width: 981px) {
+  body:has(.auth-shell) { padding-left: 0; }
+}
