@@ -1,0 +1,169 @@
+/* LexIA Paraguay — adaptación visual basada en lex-ia-paraguay-demo.html.
+   Solo presentación: no modifica scripts, selectores de datos ni lógica de módulos. */
+:root {
+  --background: 210 20% 97%;
+  --foreground: 220 27% 12%;
+  --card: 0 0% 100%;
+  --card-foreground: 220 27% 12%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 220 27% 12%;
+  --primary: 217 55% 19%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 210 25% 95%;
+  --secondary-foreground: 220 27% 12%;
+  --muted: 210 25% 95%;
+  --muted-foreground: 215 14% 42%;
+  --accent: 217 55% 19%;
+  --accent-foreground: 0 0% 100%;
+  --border: 214 20% 89%;
+  --input: 214 20% 89%;
+  --ring: 217 55% 19%;
+  --radius: .65rem;
+  --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-heading: "Source Serif 4", Georgia, serif;
+  --shadow-card: 0 1px 2px rgba(15,23,42,.04), 0 8px 22px -14px rgba(15,23,42,.14);
+  --shadow-float: 0 18px 42px -22px rgba(15,23,42,.24);
+}
+html.dark {
+  --background: 222 47% 7%;
+  --foreground: 210 40% 96%;
+  --card: 222 40% 11%;
+  --card-foreground: 210 40% 96%;
+  --popover: 222 40% 11%;
+  --popover-foreground: 210 40% 96%;
+  --primary: 214 55% 76%;
+  --primary-foreground: 222 47% 10%;
+  --secondary: 217 33% 17%;
+  --secondary-foreground: 210 40% 96%;
+  --muted: 217 33% 15%;
+  --muted-foreground: 215 20% 68%;
+  --accent: 214 55% 76%;
+  --accent-foreground: 222 47% 10%;
+  --border: 217 25% 22%;
+  --input: 217 25% 24%;
+  --ring: 214 55% 76%;
+  color-scheme: dark;
+}
+body { font-family: var(--font-body); background: hsl(var(--background)); }
+h1,h2,h3,h4,h5,h6 { font-family: var(--font-heading); }
+.card,.auth-card,.lexia-metric,.lexia-tool,.lexia-panel { box-shadow: var(--shadow-card); }
+.btn { border-radius: 7px; font-weight: 700; }
+.btn-primary { background: #162b4d; border-color: #162b4d; color: #fff; }
+html.dark .btn-primary { background: #dbe5f1; border-color: #dbe5f1; color: #142238; }
+
+/* Navegación lateral del HTML de referencia: conserva los enlaces originales. */
+@media (min-width: 981px) {
+  .site-header {
+    position: fixed; inset: 0 auto 0 0; width: 252px; height: 100vh;
+    display: flex; flex-direction: column; overflow-y: auto;
+    background: hsl(var(--card)); border-right: 1px solid hsl(var(--border));
+    border-bottom: 0; backdrop-filter: none;
+  }
+  .header-inner {
+    width: 100%; height: auto; max-width: none; padding: 18px 16px 14px;
+    display: flex; flex-direction: column; align-items: stretch; gap: 16px;
+  }
+  .brand { padding: 4px 8px 14px; border-bottom: 1px solid hsl(var(--border)); }
+  .brand-logo { width: 38px; height: 38px; }
+  .brand-name { font-family: var(--font-heading); font-size: 18px; letter-spacing: -.02em; text-transform: none; }
+  .brand-sub { font-size: 9px; letter-spacing: .07em; }
+  .header-nav { display: none; }
+  .header-right { justify-content: flex-start; gap: 8px; flex-wrap: wrap; }
+  .badge-seguro { display: none; }
+  .header-right [data-menu-toggle] { display: none; }
+  .subnav { display: block; flex: 1; border: 0; background: transparent; }
+  .subnav-inner {
+    max-width: none; padding: 4px 12px 18px; display: flex; flex-direction: column;
+    align-items: stretch; gap: 3px; overflow: visible;
+  }
+  .subnav-inner a {
+    display: flex; align-items: center; gap: 11px; min-height: 40px;
+    padding: 9px 11px; border-radius: 7px; border: 1px solid transparent;
+    font-size: 12.5px; font-weight: 600; color: hsl(var(--muted-foreground));
+  }
+  .subnav-inner a svg { width: 16px; height: 16px; flex: none; }
+  .subnav-inner a:hover { background: hsl(var(--muted)); color: hsl(var(--foreground)); }
+  .subnav-inner a[aria-current="page"] {
+    color: #162b4d; background: #eef2f7; border-color: #e1e7ef;
+  }
+  html.dark .subnav-inner a[aria-current="page"] {
+    color: #e7eef8; background: #26364c; border-color: #34465f;
+  }
+  body { padding-left: 252px; }
+  .page { max-width: 1280px; padding: 28px clamp(20px,3vw,42px) 64px; }
+  .site-footer { margin-left: 0; }
+  .mobile-menu { display: none !important; }
+}
+.dashboard-page { max-width: 1280px; }
+.dashboard-page .lexia-welcome {
+  min-height: 300px; padding: clamp(26px,4vw,46px);
+  border-radius: 9px; border: 1px solid #233a59;
+  background: linear-gradient(118deg,#162b4d 0%,#203b60 58%,#294768 100%);
+  box-shadow: 0 18px 42px -28px rgba(15,23,42,.5);
+}
+.dashboard-page .lexia-welcome::before { opacity: .1; }
+.dashboard-page .lexia-kicker,.dashboard-page .lexia-overline { color: #a8b9cf; letter-spacing: .16em; }
+.dashboard-page .lexia-welcome h1 { font-family: "Source Serif 4",Georgia,serif; font-size: clamp(2rem,4vw,3.5rem); }
+.dashboard-page .lexia-welcome h1 em { color: #c8d4e2; }
+.dashboard-page .lexia-welcome-copy > p { max-width: 600px; font-size: 13px; }
+.dashboard-page .lexia-welcome-aside { border-left-color: rgba(255,255,255,.2); }
+.dashboard-page .lexia-aside-label,.dashboard-page .lexia-time-label,.dashboard-page .lexia-time-date { color: #b9c8d9; }
+.dashboard-page .lexia-aside-title,.dashboard-page .lexia-time { color: #f7f9fc; }
+.dashboard-page .lexia-metrics { border-radius: 9px; margin: 16px 0 34px; }
+.dashboard-page .lexia-metric { padding: 17px 20px; }
+.dashboard-page .lexia-section-heading h2,.dashboard-page .lexia-legal-strip h2 {
+  font-family: "Source Serif 4",Georgia,serif;
+}
+.dashboard-page .lexia-tools { gap: 12px; }
+.dashboard-page .lexia-tool { min-height: 205px; border-radius: 8px; padding: 18px; }
+.dashboard-page .lexia-tool-featured { background: #162b4d; border-color: #162b4d; }
+.dashboard-page .lexia-tool-icon { border-radius: 8px; }
+.dashboard-page .lexia-legal-strip { border-radius: 8px; border-left-width: 3px; }
+.dashboard-page .lexia-panel { border-radius: 8px; }
+.dashboard-page .lexia-activity-grid { gap: 12px; }
+html:not(.dark) .dashboard-page .lexia-tool-featured { background: #162b4d; color: #f3f5f8; border-color: #162b4d; }
+html:not(.dark) .dashboard-page .lexia-tool-featured .lexia-tool-number,
+html:not(.dark) .dashboard-page .lexia-tool-featured p { color: #c1cad5; }
+html:not(.dark) .dashboard-page .lexia-tool-featured .lexia-tool-icon { color: #dbe2e9; border-color: #526174; }
+html:not(.dark) .dashboard-page .lexia-tool-featured .lexia-tool-link { color: #f5f7f9; }
+html:not(.dark) .dashboard-page .lexia-welcome { color:#f4f6f8; background:linear-gradient(118deg,#162b4d 0%,#203b60 58%,#294768 100%); }
+html:not(.dark) .dashboard-page .lexia-welcome h1 { color:#f7f8fa; }
+html:not(.dark) .dashboard-page .lexia-welcome h1 em { color:#c8d4e2; }
+html:not(.dark) .dashboard-page .lexia-welcome-copy > p { color:rgba(236,241,247,.76); }
+html:not(.dark) .dashboard-page .lexia-welcome-aside { border-color:rgba(255,255,255,.2); }
+html:not(.dark) .dashboard-page .lexia-aside-label,html:not(.dark) .dashboard-page .lexia-time-label,html:not(.dark) .dashboard-page .lexia-time-date { color:#b9c8d9; }
+html:not(.dark) .dashboard-page .lexia-aside-title,html:not(.dark) .dashboard-page .lexia-time { color:#f7f9fc; }
+
+/* Tarjetas, campos y paneles de los módulos conservan sus IDs y atributos data-*. */
+.card,.auth-card { border-radius: 9px; }
+.input,.textarea,select { border-radius: 7px; }
+.pill,.chip { border-radius: 5px; }
+.site-footer { border-top: 1px solid hsl(var(--border)); }
+@media (max-width: 980px) {
+  body { padding-left: 0; }
+  .site-header { position: sticky; top: 0; width: 100%; height: auto; overflow: visible; }
+  .header-inner { height: 62px; max-width: 100%; padding: 0 14px; flex-direction: row; align-items: center; }
+  .brand { padding: 0; border: 0; flex: 1; }
+  .brand-sub { max-width: 180px; }
+  .header-right { gap: 6px; }
+  .header-nav { display: none; }
+  .subnav { display: block; border-top: 1px solid hsl(var(--border)); }
+  .subnav-inner { display: flex; flex-direction: row; align-items: center; gap: 5px; padding: 7px 12px; overflow-x: auto; }
+  .subnav-inner a { flex: 0 0 auto; min-height: 34px; padding: 7px 10px; border-radius: 6px; font-size: 11px; }
+  .subnav-inner a svg { width: 14px; height: 14px; }
+  .page { padding: 20px 14px 48px; }
+  .dashboard-page .lexia-tools { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width: 560px) {
+  .dashboard-page .lexia-tools { grid-template-columns: 1fr; }
+  .dashboard-page .lexia-metrics { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .dashboard-page .lexia-metric { padding: 13px; }
+  .dashboard-page .lexia-legal-strip { align-items: flex-start; flex-direction: column; }
+  .dashboard-page .lexia-activity-grid { grid-template-columns: 1fr; }
+  .dashboard-page .lexia-welcome { padding: 24px 20px; }
+  .dashboard-page .lexia-welcome h1 { font-size: 2.15rem; }
+}
+/* Las pantallas de autenticación no usan la navegación lateral. */
+@media (min-width: 981px) {
+  body:has(.auth-shell) { padding-left: 0; }
+}
